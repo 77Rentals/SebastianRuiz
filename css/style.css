@@ -106,7 +106,9 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; }
 }
 .nav-logo span { color: var(--gold-400); font-style: italic; }
 .nav-links { display: flex; gap: 30px; flex: 1; justify-content: center; }
+@media (max-width: 1200px) and (min-width: 901px) { .nav-links { gap: 18px; } .nav-links a { font-size: 0.76rem; letter-spacing: 0.06em; } }
 .nav-links a {
+  white-space: nowrap;
   color: var(--text-soft);
   font-size: 0.82rem;
   font-weight: 500;
@@ -458,8 +460,36 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; }
 .edu-card h3 { font-size: 1.18rem; margin-bottom: 8px; font-weight: 600; }
 .edu-org { color: #5c6675; font-size: 0.9rem; }
 
+/* ---------- AI SYSTEMS ---------- */
+.ai-lead { font-size: 1.08rem; color: #33405a; max-width: 70ch; margin-bottom: 36px; }
+.ai-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.ai-card {
+  background: var(--paper);
+  border: 1px solid rgba(11,27,48,0.1);
+  border-left: 3px solid var(--gold-500);
+  border-radius: 2px;
+  padding: 28px 30px;
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.ai-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(11,27,48,0.1); }
+.ai-card h3 { font-size: 1.12rem; margin-bottom: 6px; font-weight: 600; }
+.ai-status {
+  display: inline-block; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--gold-500); font-weight: 600; margin-bottom: 12px;
+}
+.ai-card p { font-size: 0.94rem; color: #40506b; line-height: 1.65; }
+.ai-stack { margin-top: 14px; font-size: 0.8rem; color: #5c6675; border-top: 1px dashed rgba(11,27,48,0.12); padding-top: 10px; }
+.roster-title { margin: 56px 0 8px; font-size: 1.3rem; }
+.roster-lead { color: #5c6675; font-size: 0.95rem; margin-bottom: 24px; max-width: 70ch; }
+.roster-grid .skill-card li strong { color: var(--ink-800); font-weight: 600; }
+
 /* ---------- SKILLS ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.skills-grid.skills-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.skills-grid.roster-grid { grid-template-columns: 2fr 1fr; }
+.roster-grid .skill-card:first-child { grid-row: span 2; }
+.roster-grid .skill-card:first-child ul { columns: 2; column-gap: 32px; }
+.roster-grid .skill-card li { break-inside: avoid; }
 .skill-card {
   background: var(--paper);
   border-radius: 2px;
@@ -885,8 +915,11 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; }
   .hero-ctas { justify-content: center; }
   .eyebrow { justify-content: center; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
-  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .skills-grid, .skills-grid.skills-grid-3 { grid-template-columns: repeat(2, 1fr); }
   .edu-grid { grid-template-columns: 1fr; }
+  .ai-grid { grid-template-columns: 1fr; }
+  .skills-grid.roster-grid { grid-template-columns: 1fr; }
+  .roster-grid .skill-card:first-child { grid-row: auto; }
   .contact-grid { grid-template-columns: 1fr; }
   .nav-links {
     position: fixed;
@@ -921,7 +954,8 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; }
 }
 @media (max-width: 560px) {
   .stats-grid { grid-template-columns: 1fr 1fr; }
-  .skills-grid { grid-template-columns: 1fr; }
+  .skills-grid, .skills-grid.skills-grid-3 { grid-template-columns: 1fr; }
+  .roster-grid .skill-card:first-child ul { columns: 1; }
   .beyond-grid { grid-template-columns: 1fr; }
   .headshot-placeholder { width: 220px; height: 280px; }
 }
