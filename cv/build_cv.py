@@ -106,7 +106,7 @@ JOBS = [
     ("Founder &amp; AI Builder (Part-Time)", "77Rentals, Colombia", "2022 - Present", [
         "Run a short-term rental business in Cartagena, Santa Marta and Bogot&aacute; with AI agents: the WhatsApp agent in production and 13 Claude Code subagents for channels, pricing, guest experience and ops tracking.",
         "Built 77rentals.com (React, TypeScript, Tailwind, Supabase): live availability and prices from the Stays API, lease contracts with e-signature, a bilingual AI course and blog, and a pricing engine that sets nightly rates on a GitHub Actions schedule with a dry-run mode.",
-        "Member of Anthropic's startup program ($45K/yr in credits and benefits).",
+        "Member of Claude Startups, Anthropic's program for early-stage founders ($45K/yr in benefits).",
         "Offer AI consulting to Colombian SMBs (diagnostic sprints, WhatsApp agents in 30 days, Claude Code bootcamps) and coach Airbnb hosts through a course and the GuestPass guest-guide product.",
     ]),
     ("Global Trade Consultant", "SM Consulting, Bogot&aacute;, Colombia", "Apr 2020 - Dec 2023", [
