@@ -2,7 +2,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.units import inch
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.enums import TA_LEFT
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable, CondPageBreak
 from reportlab.lib import colors
 
 NAVY = colors.HexColor('#0a1830')
@@ -20,8 +20,8 @@ styles.add(ParagraphStyle('Headline', fontName='Helvetica-Oblique', fontSize=10,
 styles.add(ParagraphStyle('Contact', fontName='Helvetica', fontSize=9.5, leading=12,
                            textColor=GREY, spaceAfter=8))
 styles.add(ParagraphStyle('SectionHead', fontName='Helvetica-Bold', fontSize=11.5, leading=14,
-                           textColor=NAVY, spaceBefore=9, spaceAfter=4, keepWithNext=1))
-styles.add(ParagraphStyle('CVBody', fontName='Helvetica', fontSize=9.7, leading=13.5,
+                           textColor=NAVY, spaceBefore=7, spaceAfter=4, keepWithNext=1))
+styles.add(ParagraphStyle('CVBody', fontName='Helvetica', fontSize=9.7, leading=13.1,
                            textColor=BODY, spaceAfter=6, alignment=TA_LEFT))
 styles.add(ParagraphStyle('Competencies', fontName='Helvetica', fontSize=9, leading=12.5,
                            textColor=GREY, spaceAfter=4))
@@ -29,13 +29,13 @@ styles.add(ParagraphStyle('JobTitle', fontName='Helvetica-Bold', fontSize=10.5, 
                            textColor=NAVY, spaceBefore=6, spaceAfter=1, keepWithNext=1))
 styles.add(ParagraphStyle('JobMeta', fontName='Helvetica-Oblique', fontSize=9, leading=11.5,
                            textColor=GOLD, spaceAfter=3, keepWithNext=1))
-styles.add(ParagraphStyle('CVBullet', fontName='Helvetica', fontSize=9.3, leading=12.8,
+styles.add(ParagraphStyle('CVBullet', fontName='Helvetica', fontSize=9.3, leading=12.4,
                            textColor=BULLET, leftIndent=12, bulletIndent=0, spaceAfter=2))
 styles.add(ParagraphStyle('SkillLine', fontName='Helvetica', fontSize=9.3, leading=13,
                            textColor=BULLET, spaceAfter=4))
 
 doc = SimpleDocTemplate('Sebastian_Ruiz_CV.pdf', pagesize=letter,
-                         topMargin=0.5 * inch, bottomMargin=0.5 * inch,
+                         topMargin=0.45 * inch, bottomMargin=0.45 * inch,
                          leftMargin=0.5 * inch, rightMargin=0.5 * inch)
 
 story = []
@@ -51,8 +51,8 @@ L_EARLIER, L_EDUCATION, L_SKILLS = 'Earlier experience', 'EDUCATION', 'SKILLS'
 
 SUMMARY = (
     "I build AI agents and put them to work inside real business operations: a WhatsApp agent that answers "
-    "a rental business's partners from live booking data, 14 custom Claude Code subagents that review "
-    "channels, pricing and operations, and autonomous pipelines on a cloud VM and a Raspberry Pi. Anything "
+    "a rental business's partners from live booking data, 19 custom Claude Code subagents that review "
+    "channels, pricing, operations and video production, and autonomous pipelines on a cloud VM and a Raspberry Pi. Anything "
     "that can change data or spend money ships with human approval, spend caps or a dry-run mode. Behind "
     "that are 8+ years of business and client work across the US and LATAM: as Head of Sales at Thankz "
     "Global Staffing I generated $760K-$950K+ in placement revenue, grew the customer base 200% and used "
@@ -77,15 +77,21 @@ SYSTEMS = [
      "researches, scripts and narrates short videos with an AI voice. Python, Claude API, Deepgram, "
      "ElevenLabs, ffmpeg, systemd timers. Capped at 6 clips and about $13 of API spend per day, sends a "
      "daily digest and posts nothing on its own."),
+    ("FRUTSclips, multi-agent studio for animated explainer videos.",
+     "A team of Claude Code agents makes short animated videos for TikTok: copywriter, director and "
+     "animator agents build each scene, a QA agent checks every frame against a checklist (text size, "
+     "safe zones, voice-to-picture match), and a runner agent renders "
+     "and uploads on the Raspberry Pi one job at a time. A health agent watches the Pi, a fix agent clears "
+     "stuck jobs from a fixed allowlist (dry run first), and a weekly analytics agent reads TikTok Studio "
+     "and proposes rule changes. I review and post every video."),
     ("StarbridgeCO, procurement intelligence prototype.",
      "Ingests live SECOP II public-contracting data (Colombia) and serves opportunity search, AI "
-     "bid/no-bid briefs, award-history analysis per entity and a contact directory. Python, FastAPI, "
+     "bid/no-bid briefs, award history per entity and contacts. Python, FastAPI, "
      "Claude API."),
     ("Retrato M&aacute;gico, talking-portrait voice agent for a Raspberry Pi 4.",
      "A guest presses a button, asks a question out loud and a Claude character answers in its own voice "
      "in English or Spanish: speech-to-text, Claude with a web-search tool, ElevenLabs voice, "
-     "motion-sensor greetings, systemd service and Chromium kiosk. Guest audio is never stored. An "
-     "earlier build added a wake word and SQLite conversation memory."),
+     "systemd service and Chromium kiosk. Guest audio is never stored."),
     ("Trade-compliance automation (project lead).",
      "Leading the replacement of an Excel/VBA model with Python for a manufacturing exporter's filings "
      "under Colombia's Plan Vallejo raw-material replenishment program (MinCIT/VUCE). I define the "
@@ -94,14 +100,14 @@ SYSTEMS = [
 ]
 
 RUNNING = ("<b>Running unattended:</b> the WhatsApp agent (GCP VM, systemd, auto-update from GitHub) and "
-           "fruts (Raspberry Pi, systemd timers, daily caps).")
+           "the fruts and FRUTSclips pipelines (Raspberry Pi, systemd timers, daily caps).")
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los Angeles (Remote from LATAM)", "Mar 2021 - Present", [
         "Introduced agentic AI workflows into SDR operations and trained the team on them: a 75% increase in operational efficiency, with a 2-person team handling the output of a traditional 8-person SDR org.",
         "Built a Claude Code subagent that researches each hiring lead, verifies the email in Apollo and drafts outreach in the house voice. A person reviews and sends every message.",
         "Generated $760K-$950K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion into 14 countries.",
-        "Deployed the sales stack (Jasper, Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) and built LinkedIn into the company's #1 new-business channel.",
+        "Built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
     ]),
     ("Founder &amp; AI Builder (Part-Time)", "77Rentals, Colombia", "2022 - Present", [
         "Run a short-term rental business in Cartagena, Santa Marta and Bogot&aacute; with AI agents: the WhatsApp agent in production and 13 Claude Code subagents for channels, pricing, guest experience and ops tracking.",
@@ -131,8 +137,7 @@ EDUCATION = [
 SKILLS = [
     ("Agentic AI", "Claude Code (custom subagents and skills), Claude API (tool use, vision and PDF input, web search), tool use with human approval, prompt engineering, browser agents with Claude in Chrome, voice agents (speech-to-text, ElevenLabs)"),
     ("Engineering &amp; Infra (built with Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux and systemd, GCP VMs, Raspberry Pi, GitHub Actions, automated tests (Vitest, pytest)"),
-    ("Automation", "n8n, Make, Zapier, AI-driven sales workflows (Claude, Jasper)"),
-    ("GTM &amp; Sales", "HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management and forecasting, team leadership (8 SDRs), negotiation and closing, Colombian government contracting"),
+    ("Automation, GTM &amp; Sales", "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing, Colombian government contracting"),
     ("Languages", "Spanish (Native), English (Fluent, professional)"),
 ]
 
@@ -140,6 +145,7 @@ RULE = colors.HexColor('#d5d5d5')
 
 
 def section(title):
+    story.append(CondPageBreak(0.9 * inch))
     story.append(Paragraph(title, styles['SectionHead']))
     story.append(HRFlowable(width='100%', thickness=0.5, color=RULE, spaceAfter=5))
 

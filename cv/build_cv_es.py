@@ -2,7 +2,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.units import inch
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.enums import TA_LEFT
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable, CondPageBreak
 from reportlab.lib import colors
 
 NAVY = colors.HexColor('#0a1830')
@@ -20,8 +20,8 @@ styles.add(ParagraphStyle('Headline', fontName='Helvetica-Oblique', fontSize=10,
 styles.add(ParagraphStyle('Contact', fontName='Helvetica', fontSize=9.5, leading=12,
                            textColor=GREY, spaceAfter=8))
 styles.add(ParagraphStyle('SectionHead', fontName='Helvetica-Bold', fontSize=11.5, leading=14,
-                           textColor=NAVY, spaceBefore=9, spaceAfter=4, keepWithNext=1))
-styles.add(ParagraphStyle('CVBody', fontName='Helvetica', fontSize=9.7, leading=13.5,
+                           textColor=NAVY, spaceBefore=7, spaceAfter=4, keepWithNext=1))
+styles.add(ParagraphStyle('CVBody', fontName='Helvetica', fontSize=9.7, leading=13.1,
                            textColor=BODY, spaceAfter=6, alignment=TA_LEFT))
 styles.add(ParagraphStyle('Competencies', fontName='Helvetica', fontSize=9, leading=12.5,
                            textColor=GREY, spaceAfter=4))
@@ -29,13 +29,13 @@ styles.add(ParagraphStyle('JobTitle', fontName='Helvetica-Bold', fontSize=10.5, 
                            textColor=NAVY, spaceBefore=6, spaceAfter=1, keepWithNext=1))
 styles.add(ParagraphStyle('JobMeta', fontName='Helvetica-Oblique', fontSize=9, leading=11.5,
                            textColor=GOLD, spaceAfter=3, keepWithNext=1))
-styles.add(ParagraphStyle('CVBullet', fontName='Helvetica', fontSize=9.3, leading=12.8,
+styles.add(ParagraphStyle('CVBullet', fontName='Helvetica', fontSize=9.3, leading=12.4,
                            textColor=BULLET, leftIndent=12, bulletIndent=0, spaceAfter=2))
 styles.add(ParagraphStyle('SkillLine', fontName='Helvetica', fontSize=9.3, leading=13,
                            textColor=BULLET, spaceAfter=4))
 
 doc = SimpleDocTemplate('Sebastian_Ruiz_CV_ES.pdf', pagesize=letter,
-                         topMargin=0.5 * inch, bottomMargin=0.5 * inch,
+                         topMargin=0.45 * inch, bottomMargin=0.45 * inch,
                          leftMargin=0.5 * inch, rightMargin=0.5 * inch)
 
 story = []
@@ -52,7 +52,7 @@ L_EARLIER, L_EDUCATION, L_SKILLS = 'Experiencia anterior', 'EDUCACI&Oacute;N', '
 SUMMARY = (
     "Construyo agentes de IA y los pongo a trabajar dentro de la operaci&oacute;n real de un negocio: un agente "
     "de WhatsApp que les responde a los socios de una empresa de rentas cortas con datos de reservas en "
-    "vivo, 14 subagentes propios de Claude Code que revisan canales, precios y operaci&oacute;n, y pipelines "
+    "vivo, 19 subagentes propios de Claude Code que revisan canales, precios, operaci&oacute;n y producci&oacute;n de video, y pipelines "
     "aut&oacute;nomos en una VM en la nube y en una Raspberry Pi. Todo lo que puede cambiar datos o gastar plata "
     "sale con aprobaci&oacute;n humana, topes de gasto o modo de prueba. Detr&aacute;s hay m&aacute;s de 8 a&ntilde;os de "
     "experiencia comercial y con clientes en EE. UU. y LATAM: como Head of Sales en Thankz Global Staffing "
@@ -80,16 +80,22 @@ SYSTEMS = [
      "segunda l&iacute;nea investiga, escribe el guion y narra videos cortos con voz de IA. Python, API de "
      "Claude, Deepgram, ElevenLabs, ffmpeg, timers de systemd. Tope de 6 clips y unos $13 de gasto en APIs "
      "al d&iacute;a, manda un resumen diario y no publica nada por su cuenta."),
+    ("FRUTSclips, estudio multiagente de videos animados explicativos.",
+     "Un equipo de agentes de Claude Code produce videos animados cortos para TikTok: agentes de guion, "
+     "direcci&oacute;n y animaci&oacute;n arman cada escena, un agente de QA revisa cada frame contra una lista "
+     "(texto, zonas seguras, voz alineada con la imagen), y un agente runner renderiza y sube en la Raspberry Pi un trabajo a la vez. Un agente "
+     "vigila la salud de la Pi, otro limpia trabajos trabados desde una lista cerrada (primero en modo de "
+     "prueba) y un agente de anal&iacute;tica lee TikTok Studio cada semana y propone ajustes. Yo reviso y "
+     "publico cada video."),
     ("StarbridgeCO, prototipo de inteligencia de contrataci&oacute;n p&uacute;blica.",
      "Ingiere datos en vivo de SECOP II y ofrece b&uacute;squeda de oportunidades, res&uacute;menes de IA para "
-     "decidir si licitar, an&aacute;lisis del historial de adjudicaciones por entidad y un directorio de "
+     "decidir si licitar, historial de adjudicaciones por entidad y "
      "contactos. Python, FastAPI, API de Claude."),
     ("Retrato M&aacute;gico, agente de voz en un retrato parlante para Raspberry Pi 4.",
      "El hu&eacute;sped oprime un bot&oacute;n, pregunta en voz alta y un personaje hecho con Claude le responde con "
      "su propia voz, en espa&ntilde;ol o ingl&eacute;s: speech-to-text, Claude con herramienta de b&uacute;squeda web, voz "
-     "de ElevenLabs, saludos por sensor de movimiento, servicio de systemd y kiosko en Chromium. El audio "
-     "del hu&eacute;sped nunca se guarda. Una versi&oacute;n anterior ten&iacute;a wake word y memoria de conversaci&oacute;n en "
-     "SQLite."),
+     "de ElevenLabs, servicio de systemd y kiosko en Chromium. El audio "
+     "del hu&eacute;sped nunca se guarda."),
     ("Automatizaci&oacute;n de comercio exterior (l&iacute;der del proyecto).",
      "Lidero el reemplazo de un modelo en Excel/VBA por Python para los tr&aacute;mites de una empresa "
      "manufacturera exportadora en el programa de reposici&oacute;n de materias primas del Plan Vallejo "
@@ -98,7 +104,7 @@ SYSTEMS = [
 ]
 
 RUNNING = ("<b>Corriendo sin supervisi&oacute;n:</b> el agente de WhatsApp (VM de GCP, systemd, se actualiza solo "
-           "desde GitHub) y fruts (Raspberry Pi, timers de systemd, topes diarios).")
+           "desde GitHub) y los pipelines fruts y FRUTSclips (Raspberry Pi, timers de systemd, topes diarios).")
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los &Aacute;ngeles (Remoto desde LATAM)", "Mar 2021 - Presente", [
@@ -133,10 +139,9 @@ EDUCATION = [
 ]
 
 SKILLS = [
-    ("IA ag&eacute;ntica", "Claude Code (subagentes y skills propios), API de Claude (tool use, entrada de im&aacute;genes y PDF, b&uacute;squeda web), tool use con aprobaci&oacute;n humana, prompt engineering, agentes de navegador con Claude in Chrome, agentes de voz (speech-to-text, ElevenLabs)"),
-    ("Ingenier&iacute;a e infraestructura (construido con Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux y systemd, VMs en GCP, Raspberry Pi, GitHub Actions, pruebas automatizadas (Vitest, pytest)"),
-    ("Automatizaci&oacute;n", "n8n, Make, Zapier, flujos de ventas con IA (Claude, Jasper)"),
-    ("GTM y ventas", "HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gesti&oacute;n y pron&oacute;stico de pipeline, liderazgo de equipos (8 SDRs), negociaci&oacute;n y cierre"),
+    ("IA ag&eacute;ntica", "Claude Code (subagentes y skills propios), API de Claude (tool use, entrada de im&aacute;genes y PDF, b&uacute;squeda web), tool use con aprobaci&oacute;n humana, agentes de navegador con Claude in Chrome, agentes de voz"),
+    ("Ingenier&iacute;a e infraestructura", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux y systemd, VMs en GCP, Raspberry Pi, GitHub Actions, pruebas automatizadas (Vitest, pytest)"),
+    ("Automatizaci&oacute;n, GTM y ventas", "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gesti&oacute;n de pipeline, liderazgo de equipos (8 SDRs), negociaci&oacute;n y cierre"),
     ("Idiomas", "Espa&ntilde;ol (Nativo), Ingl&eacute;s (Fluido, profesional)"),
 ]
 
@@ -144,6 +149,7 @@ RULE = colors.HexColor('#d5d5d5')
 
 
 def section(title):
+    story.append(CondPageBreak(0.9 * inch))
     story.append(Paragraph(title, styles['SectionHead']))
     story.append(HRFlowable(width='100%', thickness=0.5, color=RULE, spaceAfter=5))
 
