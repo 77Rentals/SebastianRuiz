@@ -1,0 +1,132 @@
+/* Learning notes: same ink + gold as the main site, a quiet reading room */
+:root {
+  --ink: #071220;
+  --deep: #0e1f3a;
+  --paper: #f6f2e9;
+  --mist: #aab8cf;
+  --gold: #d9b558;
+  --sage: #9cc5a9;
+  --line: rgba(170, 184, 207, 0.18);
+  --display: "Fraunces", Georgia, serif;
+  --body: "Archivo", -apple-system, "Segoe UI", sans-serif;
+  --col: 40rem;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+.top, main, .foot { max-width: var(--col); margin: 0 auto; padding: 0 1.25rem; }
+
+.top {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-top: 1.25rem; padding-bottom: 1rem;
+  font-size: 0.9375rem; color: var(--mist);
+}
+.home { text-decoration: none; font-family: var(--display); font-size: 1.125rem; color: var(--paper); }
+
+/* week picker: a horizontal strip, scrolls on phones */
+.weeks {
+  display: flex; gap: 0.5rem; overflow-x: auto;
+  padding: 0.25rem 0 1rem; margin: 0 -1.25rem; padding-left: 1.25rem; padding-right: 1.25rem;
+  scrollbar-width: none;
+}
+.weeks::-webkit-scrollbar { display: none; }
+.weeks a {
+  flex: none; text-decoration: none; white-space: nowrap;
+  padding: 0.375rem 0.875rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--mist); font-size: 0.875rem;
+}
+.weeks a[aria-current="true"] { background: var(--gold); border-color: var(--gold); color: var(--ink); font-weight: 600; }
+
+/* issue head */
+.issue-date { color: var(--mist); font-size: 0.9375rem; margin: 1rem 0 0.5rem; }
+.issue h1 {
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(1.875rem, 6.5vw, 2.75rem); line-height: 1.12;
+  letter-spacing: -0.01em; margin: 0 0 1.25rem;
+  font-variation-settings: "opsz" 144;
+}
+.gist { margin: 0 0 1rem; padding-left: 1.1rem; }
+.gist li { margin-bottom: 0.4rem; }
+.progress { color: var(--mist); font-size: 0.9375rem; margin: 0 0 2rem; }
+
+/* lessons */
+.lesson { border-top: 1px solid var(--line); }
+.lesson:last-of-type { border-bottom: 1px solid var(--line); }
+.lesson summary {
+  list-style: none; cursor: pointer;
+  display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; align-items: start;
+  padding: 1.25rem 0;
+}
+.lesson summary::-webkit-details-marker { display: none; }
+.lesson h2 { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; margin: 0; }
+.lesson .level { grid-column: 1; font-size: 0.875rem; font-weight: 600; }
+.level.do { color: var(--gold); }
+.level.try { color: var(--sage); }
+.level.know { color: var(--mist); }
+.lesson .chev {
+  grid-column: 2; grid-row: 1 / span 2; align-self: center;
+  width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 1px solid var(--line);
+  display: grid; place-items: center; color: var(--mist); transition: transform 0.2s ease;
+}
+.lesson[open] .chev { transform: rotate(45deg); }
+.lesson.done h2 { color: var(--mist); }
+.lesson.done .level::after { content: " · understood"; color: var(--mist); font-weight: 400; }
+
+.body { padding: 0 0 1.75rem; }
+.body ul.points { margin: 0 0 1.5rem; padding-left: 1.1rem; }
+.body ul.points li { margin-bottom: 0.5rem; }
+
+/* the one loud element: why it matters to me */
+.why {
+  margin: 0 0 1.75rem; padding: 0.25rem 0 0.25rem 1rem;
+  border-left: 3px solid var(--gold);
+  font-family: var(--display); font-style: italic; font-size: 1.25rem; line-height: 1.45;
+  color: #f1e3b8;
+}
+
+.body h3 { font-family: var(--body); font-size: 0.9375rem; font-weight: 700; color: var(--mist); margin: 0 0 0.5rem; }
+.steps { margin: 0 0 1.5rem; padding-left: 1.25rem; }
+.steps li { margin-bottom: 0.5rem; padding-left: 0.25rem; }
+.steps li::marker { color: var(--sage); font-weight: 700; }
+
+.words { margin: 0 0 1.5rem; }
+.words div { padding: 0.625rem 0; border-bottom: 1px dashed var(--line); }
+.words div:last-child { border-bottom: 0; }
+.words dt { font-weight: 700; }
+.words dd { margin: 0.125rem 0 0; color: #d6dceb; }
+
+.sources { margin: 0 0 1.25rem; padding: 0; list-style: none; font-size: 0.9375rem; }
+.sources li { margin-bottom: 0.25rem; }
+.sources a { color: var(--gold); text-underline-offset: 3px; }
+
+.got-it {
+  font: inherit; font-size: 0.9375rem; font-weight: 600; cursor: pointer;
+  background: transparent; color: var(--paper);
+  border: 1px solid var(--line); border-radius: 999px; padding: 0.5rem 1rem;
+}
+.got-it[aria-pressed="true"] { background: var(--sage); border-color: var(--sage); color: var(--ink); }
+
+.skipped { color: var(--mist); font-size: 0.9375rem; margin: 2rem 0 0; }
+.loading, .error { color: var(--mist); padding: 2rem 0; }
+
+.foot { color: var(--mist); font-size: 0.875rem; padding-top: 2.5rem; padding-bottom: 3rem; }
+
+@media (min-width: 48rem) {
+  body { font-size: 1.125rem; }
+  .top { padding-top: 2rem; padding-bottom: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lesson .chev { transition: none; }
+}

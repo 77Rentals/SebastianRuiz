@@ -1,0 +1,120 @@
+{
+  "updated": "2026-12-09",
+  "issues": [
+    {
+      "date": "2026-12-09",
+      "title": "A new model to test, and old model names to clean out",
+      "summary": [
+        "First issue, so it covers the last 30 days (Nov 9 to Dec 9).",
+        "Claude Fable 5.2 launched. Opus 5.5 is still Anthropic's recommended everyday model.",
+        "Several older models were retired, so any agent pinned to one of them will fail.",
+        "Claude Code shipped seven updates with fixes to scheduled tasks, permissions and Windows."
+      ],
+      "lessons": [
+        {
+          "level": "do",
+          "title": "Check your agents for retired model names",
+          "bullets": [
+            "Sonnet 4.5 stopped working on Nov 30.",
+            "Fast mode on Opus 4.8 was removed on Nov 30.",
+            "Opus 4.5 retires on the API on Jan 22, 2027.",
+            "An agent file that names one of these models in its settings will error instead of running."
+          ],
+          "why": "Your recruiting outreach agent, the rentals bot agents and the nine video-pipeline agents each have a model line. One stale name and a scheduled run quietly fails.",
+          "steps": [
+            "In Claude Code, ask: \"Search every project's .claude/agents folder for model: lines and list any that name an old model.\"",
+            "For any hit, replace it with opus or sonnet, or delete the line so the agent uses the session's model.",
+            "Run that agent once on a small task to confirm it starts."
+          ],
+          "words": [
+            { "term": "Frontmatter", "meaning": "The settings block between the --- lines at the top of an agent or skill file. The model: line lives there." },
+            { "term": "Retired model", "meaning": "A model Anthropic has switched off. Requests that name it fail rather than falling back to a newer one." }
+          ],
+          "sources": [
+            { "label": "Claude Platform release notes (Nov 23 and Nov 30)", "url": "https://platform.claude.com/docs/en/release-notes/api" }
+          ]
+        },
+        {
+          "level": "try",
+          "title": "Test Claude Fable 5.2 on one heavy job",
+          "bullets": [
+            "New model launched Nov 9, alongside a restricted model called Mythos 5.2.",
+            "Anthropic reports it matches Opus 5.5 on one coding benchmark at about half the cost per task, at high effort.",
+            "It is pitched as a good orchestrator: the model that plans and hands work to other agents.",
+            "Price: $8 per million input tokens, $40 per million output tokens.",
+            "That is one vendor benchmark, so treat it as a claim to test, not a fact."
+          ],
+          "why": "Your biggest bills come from long, multi-agent jobs like the video pipeline and the SEO audit. If Fable holds up there, it is real money saved every week.",
+          "steps": [
+            "Pick one job you run often and know well, like a full video-pipeline pass.",
+            "Run it once on Opus 5.5 and once on Fable 5.2, same input.",
+            "Compare the output quality and the cost shown in the usage view. Keep whichever wins."
+          ],
+          "words": [
+            { "term": "Orchestrator", "meaning": "The main agent that splits a big task into pieces and sends them to subagents, then combines the results." },
+            { "term": "Effort", "meaning": "How hard the model thinks before answering. Higher effort means better reasoning but more tokens. Claude Code defaults to medium." }
+          ],
+          "sources": [
+            { "label": "Introducing Claude Fable 5.2 and Mythos 5.2", "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2" }
+          ]
+        },
+        {
+          "level": "try",
+          "title": "Scheduled tasks may now stop and ask before moving files",
+          "bullets": [
+            "Since Claude Code 2.1.340, accept-edits mode asks before every mv (move or rename) command.",
+            "A task running unattended has no one to answer, so it can stall.",
+            "The fix is an allow rule that pre-approves moves for that project."
+          ],
+          "why": "Your daily pricing task and the Sunday SEO audit run while you are away. If either one stops finishing, this is the first thing to check.",
+          "steps": [
+            "Next time a scheduled run looks stuck, open its run and look for a permission question about mv.",
+            "If you see one, ask Claude Code to add the allow rule Bash(mv *) to that project's .claude/settings.json.",
+            "Only add it to projects that actually need it."
+          ],
+          "words": [
+            { "term": "Allow rule", "meaning": "A line in settings that pre-approves a kind of command, so Claude runs it without asking you first." },
+            { "term": "Headless run", "meaning": "A run with no person watching, like a scheduled task. Any question it asks goes unanswered." }
+          ],
+          "sources": [
+            { "label": "Claude Code changelog (version 2.1.340)", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "Skills can now run in the background in the desktop app",
+          "bullets": [
+            "Since 2.1.337, a skill can run in the background while you keep working.",
+            "To keep a skill running in front of you, add background: false to its frontmatter.",
+            "Skill, command and agent files with frontmatter over 64 KB no longer load. Running /status names any file that failed."
+          ],
+          "why": "Long skills like the humanizer pass or a design skill could now finish on their own while you do something else, which matters when you run several projects in one day.",
+          "words": [
+            { "term": "Skill", "meaning": "A folder with instructions Claude loads when a task matches its description, like a reusable playbook." }
+          ],
+          "sources": [
+            { "label": "Claude Code changelog", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "Smaller fixes worth knowing",
+          "bullets": [
+            "Scheduled tasks: fixes for recurring tasks that skipped a run after a restart, or ran twice.",
+            "Cloud scheduled tasks that open draft pull requests now run reliably.",
+            "Windows: Bash now asks before touching shortcut (.lnk) and system files.",
+            "Sandboxed commands no longer read saved SSH or cloud logins by default.",
+            "Claude Design is moving into Claude itself; its standalone site closes Dec 14.",
+            "Claude in Slack is now generally available."
+          ],
+          "why": "Nothing to change. If a scheduled task misbehaved last month, try it again before digging in, because it may already be fixed.",
+          "sources": [
+            { "label": "Claude Code changelog", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" },
+            { "label": "Claude apps changelog", "url": "https://claude.com/changelog" }
+          ]
+        }
+      ],
+      "skipped": "Skipped as not relevant to how I use Claude: IPO news, two cryptography statements, a research post on measuring model capabilities, and an engineering post on rewriting the Messages API in Rust."
+    }
+  ]
+}
