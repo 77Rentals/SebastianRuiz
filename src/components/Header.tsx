@@ -63,9 +63,9 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
             id="menu"
             aria-label={t(nav.main)}
             className={cn(
-              'max-lg:absolute max-lg:inset-x-0 max-lg:top-full max-lg:flex-col max-lg:border-b max-lg:border-line max-lg:bg-paper max-lg:px-[clamp(20px,5vw,56px)] max-lg:pt-2 max-lg:pb-5',
-              'lg:flex lg:gap-1',
-              open ? 'max-lg:flex' : 'max-lg:hidden',
+              'max-xl:absolute max-xl:inset-x-0 max-xl:top-full max-xl:flex-col max-xl:border-b max-xl:border-line max-xl:bg-paper max-xl:px-[clamp(20px,5vw,56px)] max-xl:pt-2 max-xl:pb-5',
+              'xl:flex xl:gap-1',
+              open ? 'max-xl:flex' : 'max-xl:hidden',
             )}
           >
             {nav.items.map((item) => {
@@ -77,9 +77,9 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
                   aria-current={current ? 'page' : undefined}
                   onClick={() => setOpen(false)}
                   className={cn(
-                    'font-medium no-underline max-lg:border-b max-lg:border-line max-lg:px-1 max-lg:py-3.5 max-lg:text-lg',
-                    'lg:rounded-md lg:px-3 lg:py-2 lg:text-[0.975rem] lg:hover:bg-ink/[0.07]',
-                    current && 'max-lg:font-bold lg:rounded-none lg:shadow-[inset_0_-2px_0_var(--color-ink)]',
+                    'font-medium whitespace-nowrap no-underline max-xl:border-b max-xl:border-line max-xl:px-1 max-xl:py-3.5 max-xl:text-lg',
+                    'xl:rounded-md xl:px-3 xl:py-2 xl:text-[0.975rem] xl:hover:bg-ink/[0.07]',
+                    current && 'max-xl:font-bold xl:rounded-none xl:shadow-[inset_0_-2px_0_var(--color-ink)]',
                   )}
                 >
                   {t(item.label)}
@@ -88,7 +88,7 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
             })}
           </nav>
           <LangToggle />
-          <a href={t(links.cv)} download className={cn(buttonVariants({ size: 'sm' }), 'max-lg:hidden')}>
+          <a href={t(links.cv)} download className={cn(buttonVariants({ size: 'sm' }), 'max-xl:hidden')}>
             <Download className="size-4" aria-hidden />
             {t(nav.downloadCv)}
           </a>
@@ -98,7 +98,7 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
             aria-expanded={open}
             aria-label={t(nav.menu)}
             onClick={() => setOpen((o) => !o)}
-            className="inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface lg:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface xl:hidden"
           >
             {open ? <X className="size-5" aria-hidden /> : <Menu className="size-5" aria-hidden />}
           </button>
