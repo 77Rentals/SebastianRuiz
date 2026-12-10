@@ -1,4 +1,5 @@
 import { Fragment, useState } from 'react'
+import { SpotlightGrid } from '@/components/ui/spotlight-grid'
 import { agents } from '@/content/agents'
 import { roster } from '@/content/site'
 import type { Team } from '@/content/types'
@@ -54,7 +55,7 @@ export function Roster() {
           {chip('all', t(roster.all), agents.length)}
           {teams.map((k) => chip(k, t(roster.filters[k]), agents.filter((a) => a.team === k).length))}
         </div>
-        <ul className="mt-[22px] grid grid-cols-[repeat(auto-fill,minmax(min(100%,290px),1fr))] gap-px overflow-hidden rounded-lg border border-line bg-line">
+        <SpotlightGrid className="mt-[22px] grid grid-cols-[repeat(auto-fill,minmax(min(100%,290px),1fr))] gap-px overflow-hidden rounded-lg border border-line bg-line">
           {shown.map((a) => (
             <li key={a.name} className="flex flex-col gap-1.5 bg-surface px-[18px] pt-4 pb-[18px]">
               <code className="font-mono text-[0.88rem] font-semibold [overflow-wrap:anywhere] text-agent">{a.name}</code>
@@ -64,7 +65,7 @@ export function Roster() {
               <small className="mt-auto pt-1.5 text-[0.78rem] font-semibold opacity-70">{t(roster.teams[a.team])}</small>
             </li>
           ))}
-        </ul>
+        </SpotlightGrid>
       </div>
     </section>
   )

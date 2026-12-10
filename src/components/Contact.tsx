@@ -1,4 +1,4 @@
-import { Download } from 'lucide-react'
+import { ArrowUpRight, Download } from 'lucide-react'
 import { buttonVariants } from '@/components/ui/button'
 import { contact, footer, hero, links } from '@/content/site'
 import { useLang } from '@/lib/lang'
@@ -24,8 +24,14 @@ export function Contact({ page }: { page: 'home' | 'journey' }) {
                 {...(w.external ? { target: '_blank', rel: 'noopener' } : {})}
                 className="group grid items-baseline gap-x-6 gap-y-1 border-b border-board-line py-[18px] no-underline sm:grid-cols-[9rem_minmax(0,1fr)]"
               >
-                <span className="text-[0.95rem] text-board-soft">{w.label}</span>
-                <b className="display text-[clamp(1.05rem,0.8rem+1.7vw,2rem)] font-semibold [overflow-wrap:anywhere] group-hover:text-human">
+                <span className="inline-flex items-center gap-1.5 text-[0.95rem] text-board-soft">
+                  {w.label}
+                  <ArrowUpRight
+                    aria-hidden
+                    className="size-4 transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-human group-focus-visible:text-human"
+                  />
+                </span>
+                <b className="display text-[clamp(1.05rem,0.8rem+1.7vw,2rem)] font-semibold [overflow-wrap:anywhere] transition-colors group-hover:text-human group-focus-visible:text-human">
                   {w.value}
                 </b>
               </a>

@@ -245,6 +245,48 @@
   }
 }
 
+/* ---------- Spotlight on the agent roster (see ui/spotlight-grid.tsx) ----------
+   --spot fades 0 -> 1 while the mouse is over the grid; the ::before layer shows
+   through the 1px gaps between tiles, each tile gets a faint tint of the same light. */
+@property --spot {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@layer components {
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .spotlight {
+      position: relative;
+      isolation: isolate;
+      transition: --spot 0.35s ease;
+    }
+    .spotlight:hover { --spot: 1; }
+    .spotlight::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: radial-gradient(
+          260px circle at var(--spot-x, -999px) var(--spot-y, -999px),
+          rgb(47 90 230 / calc(var(--spot) * 0.95)),
+          transparent 70%
+        )
+        fixed;
+    }
+    .spotlight > li {
+      position: relative;
+      z-index: 1;
+      background-image: radial-gradient(
+        340px circle at var(--spot-x, -999px) var(--spot-y, -999px),
+        rgb(47 90 230 / calc(var(--spot) * 0.075)),
+        transparent 70%
+      );
+      background-attachment: fixed;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

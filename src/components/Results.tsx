@@ -1,3 +1,4 @@
+import { NumberTicker } from '@/components/ui/number-ticker'
 import { results } from '@/content/site'
 import { useLang } from '@/lib/lang'
 import { cn } from '@/lib/utils'
@@ -33,12 +34,14 @@ export function Results() {
           </div>
 
           <dl className="border-t-2 border-ink">
-            {results.ledger.map((row) => (
+            {results.ledger.map((row, i) => (
               <div
                 key={row.figure}
                 className="grid items-baseline gap-x-6 gap-y-1 border-b border-line py-4 sm:grid-cols-[14.5rem_minmax(0,1fr)]"
               >
-                <dt className="display text-[clamp(1.6rem,1.2rem+1.2vw,2rem)] leading-none whitespace-nowrap">{row.figure}</dt>
+                <dt className="display text-[clamp(1.6rem,1.2rem+1.2vw,2rem)] leading-none whitespace-nowrap">
+                  <NumberTicker value={row.figure} delay={i * 120} />
+                </dt>
                 <dd className="text-ink-soft">{t(row.text)}</dd>
               </div>
             ))}
