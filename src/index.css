@@ -1,0 +1,251 @@
+@import "tailwindcss" source("./");
+@source "../index.html";
+@source "../journey.html";
+
+/* Palette logic: ink navy for structure, `agent` blue = an agent acts,
+   `human` yellow = a person decides, `limit` red = a hard limit. */
+@theme {
+  --color-paper: #f2f4f7;
+  --color-surface: #ffffff;
+  --color-ink: #0c1b3a;
+  --color-ink-soft: #44506a;
+  --color-line: #d3d9e3;
+  --color-agent: #2248c9;
+  --color-agent-bright: #2f5ae6;
+  --color-human: #ffc81f;
+  --color-limit: #c4122f;
+  --color-board: #0c1b3a;
+  --color-board-raised: #15295a;
+  --color-board-line: rgb(255 255 255 / 0.16);
+  --color-board-soft: #b3bdd4;
+  --color-board-red: #ff8291;
+
+  --font-display: "Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --font-sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-wait: wait 1.5s ease-in-out infinite;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes wait {
+    0%, 100% { box-shadow: 0 0 0 0 rgb(255 200 31 / 0.6); }
+    50% { box-shadow: 0 0 0 10px rgb(255 200 31 / 0); }
+  }
+}
+
+/* shadcn / 21st.dev tokens, mapped onto the site palette so pasted
+   components pick up the right colours without edits. */
+:root {
+  --radius: 0.5rem;
+  --background: #f2f4f7;
+  --foreground: #0c1b3a;
+  --card: #ffffff;
+  --card-foreground: #0c1b3a;
+  --popover: #ffffff;
+  --popover-foreground: #0c1b3a;
+  --primary: #0c1b3a;
+  --primary-foreground: #ffffff;
+  --secondary: #e6eaf1;
+  --secondary-foreground: #0c1b3a;
+  --muted: #e6eaf1;
+  --muted-foreground: #44506a;
+  --accent: #ffc81f;
+  --accent-foreground: #0c1b3a;
+  --destructive: #c4122f;
+  --border: #d3d9e3;
+  --input: #d3d9e3;
+  --ring: #2248c9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  button { cursor: pointer; }
+  :focus-visible {
+    outline: 3px solid var(--color-agent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .on-dark :focus-visible { outline-color: var(--color-human); }
+}
+
+@utility wrap {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 56px);
+}
+@utility band {
+  padding-block: clamp(64px, 9vw, 120px);
+}
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+@utility title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 1.2rem + 3.2vw, 3.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+  max-width: 18ch;
+}
+@utility lead {
+  margin-top: 18px;
+  max-width: 62ch;
+  font-size: 1.125rem;
+  color: var(--color-ink-soft);
+}
+
+/* ---------- Run diagram on the systems board ----------
+   Three lifelines (people / agent / data); each step sits on its lane and a
+   short hop line joins it to the lane of the step before. */
+@layer components {
+  .flow {
+    --c1: calc((100% - 32px) / 6);
+    --c2: 50%;
+    --c3: calc(100% - (100% - 32px) / 6);
+    position: relative;
+    display: grid;
+    gap: 22px;
+    padding-block: 22px;
+    background-image:
+      linear-gradient(var(--color-board-line), var(--color-board-line)),
+      linear-gradient(var(--color-board-line), var(--color-board-line)),
+      linear-gradient(var(--color-board-line), var(--color-board-line));
+    background-repeat: no-repeat;
+    background-size: 1px 100%;
+    background-position: var(--c1) 0, var(--c2) 0, var(--c3) 0;
+  }
+  .step {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 16px;
+    opacity: 0.5;
+    transition: opacity 0.35s;
+  }
+  .step.is-on { opacity: 1; }
+  .step[data-lane="people"] .step-card { grid-column: 1; }
+  .step[data-lane="agent"] .step-card { grid-column: 2; }
+  .step[data-lane="data"] .step-card { grid-column: 3; }
+
+  .step::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    height: 2px;
+    background: var(--color-board-soft);
+    opacity: 0.55;
+    display: none;
+  }
+  .step[data-from="people"][data-lane="agent"]::before,
+  .step[data-from="agent"][data-lane="people"]::before { display: block; left: var(--c1); width: calc(var(--c2) - var(--c1)); }
+  .step[data-from="agent"][data-lane="data"]::before,
+  .step[data-from="data"][data-lane="agent"]::before { display: block; left: var(--c2); width: calc(var(--c3) - var(--c2)); }
+  .step[data-from="people"][data-lane="data"]::before,
+  .step[data-from="data"][data-lane="people"]::before { display: block; left: var(--c1); width: calc(var(--c3) - var(--c1)); }
+
+  .step-card {
+    position: relative;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.93rem;
+    line-height: 1.38;
+    background: var(--color-board-raised);
+    border: 1.5px solid var(--color-board-line);
+    color: #fff;
+  }
+  .step-card strong { display: block; font-weight: 600; }
+  .step-card .more { display: block; margin-top: 4px; color: var(--color-board-soft); font-size: 0.87rem; }
+  .step-card .lane-tag { display: none; }
+  .step[data-lane="people"] .step-card { background: #fff; border-color: #fff; color: var(--color-ink); }
+  .step[data-lane="people"] .step-card .more { color: var(--color-ink-soft); }
+  .step[data-lane="agent"] .step-card { background: var(--color-agent-bright); border-color: var(--color-agent-bright); }
+  .step[data-lane="agent"] .step-card .more { color: #dbe4ff; }
+  .step[data-kind="gate"][data-lane] .step-card { background: var(--color-human); border-color: var(--color-human); color: var(--color-ink); }
+  .step[data-kind="gate"][data-lane] .step-card .more { color: #3a3206; }
+  .step[data-kind="limit"][data-lane] .step-card {
+    background: transparent;
+    color: #fff;
+    border-color: var(--color-board-red);
+    border-left-width: 6px;
+  }
+  .step[data-kind="limit"][data-lane] .step-card .more { color: var(--color-board-soft); }
+  .step.is-waiting .step-card { animation: var(--animate-wait); }
+
+  @media (max-width: 700px) {
+    .flow {
+      margin-top: 22px;
+      gap: 12px;
+      padding: 4px 0 4px 22px;
+      background-size: 2px 100%;
+      background-image: linear-gradient(var(--color-board-line), var(--color-board-line));
+      background-position: 5px 0;
+    }
+    .step { display: block; }
+    .step::before { display: none !important; }
+    .step::after {
+      content: "";
+      position: absolute;
+      left: -22px;
+      top: 18px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--color-board);
+      border: 2px solid var(--color-board-soft);
+    }
+    .step.is-on::after { background: var(--color-board-soft); }
+    .step[data-kind="gate"]::after { border-color: var(--color-human); }
+    .step[data-kind="gate"].is-on::after { background: var(--color-human); }
+    .step-card .lane-tag { display: block; font-size: 0.74rem; font-weight: 700; margin-bottom: 3px; opacity: 0.72; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

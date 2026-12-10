@@ -4,3 +4,7 @@ Thumbs.db
 
 # Private job-search drafts (never committed or deployed)
 job-search/
+
+# Build
+node_modules/
+dist/
