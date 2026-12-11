@@ -1,6 +1,130 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "issues": [
+    {
+      "date": "2026-12-11",
+      "title": "A quiet week: small Claude Code fixes that help scheduled work",
+      "summary": [
+        "Claude Code shipped a larger update (2.1.345) with fixes for scheduled tasks and helper agents.",
+        "Claude Duet, a proactive assistant, left research preview.",
+        "Apps that call Claude can now run slow tools in the background (async tools).",
+        "No new model this week and nothing you must change."
+      ],
+      "lessons": [
+        {
+          "level": "try",
+          "title": "Update Claude Code, then watch your scheduled tasks",
+          "bullets": [
+            "Version 2.1.345 fixes helper agents (subagents) in scheduled tasks being handed the whole task.",
+            "Scheduled runs that hit a temporary start-up problem are now retried instead of failing.",
+            "Cloud sessions that waited forever on a permission prompt are fixed.",
+            "Earlier fixes stopped scheduled tasks running twice after a restart."
+          ],
+          "why": "You rely on scheduled runs for outreach, rentals pricing and SEO checks. These fixes make them more dependable, but only after you update.",
+          "steps": [
+            "Update the Claude desktop app and Claude Code to the latest version.",
+            "Run one scheduled task by hand and confirm it finishes.",
+            "Next week, check that the task ran once and on time."
+          ],
+          "words": [
+            {
+              "term": "Subagent",
+              "meaning": "A helper agent that Claude hands one part of a job to."
+            },
+            {
+              "term": "Scheduled task",
+              "meaning": "A job Claude runs by itself at a set time."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "level": "try",
+          "title": "Use /changelog to see what changed since your last update",
+          "bullets": [
+            "The old /release-notes command is now /changelog; the old name still works.",
+            "It shows what is new since your last update and can be searched.",
+            "Plan mode now decides for itself when to use its research helpers."
+          ],
+          "why": "Updates arrive often. One command tells you what changed without reading long release pages.",
+          "steps": [
+            "Type /changelog in Claude Code.",
+            "Search for words like scheduled, subagent or memory."
+          ],
+          "words": [
+            {
+              "term": "Plan mode",
+              "meaning": "A mode where Claude proposes a plan and waits for your approval before changing anything."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "Auto memory and auto mode got small adjustments",
+          "bullets": [
+            "Claude can again act on a go-ahead you asked it to remember, such as always pushing after a commit.",
+            "Turning auto memory off now really stops memories being saved in an open chat.",
+            "Auto mode no longer trusts approvals that come from hooks inside skills or agents.",
+            "Auto mode also checks sandboxed commands like any other command."
+          ],
+          "why": "If you use remembered rules or auto mode, behavior may feel slightly different after updating. Review any remembered go-aheads you no longer want.",
+          "words": [
+            {
+              "term": "Auto mode",
+              "meaning": "A setting where Claude approves routine actions itself and blocks risky ones."
+            },
+            {
+              "term": "Hook",
+              "meaning": "A small automatic step that runs when something happens, such as a session starting."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "Claude Duet and async tools",
+          "bullets": [
+            "Claude Duet, a proactive agent that checks email and calendar and picks up tasks, is out of research preview on paid plans (Dec 10).",
+            "Async tools let an app tell Claude a tool is still running and deliver the result later.",
+            "Claude keeps working meanwhile instead of waiting."
+          ],
+          "why": "Nothing to change now. Duet is worth watching as an option for routine inbox and calendar chores, and async tools may make long jobs in your agents less blocking.",
+          "words": [
+            {
+              "term": "Async",
+              "meaning": "Short for asynchronous: the work finishes later while other work continues."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude apps changelog",
+              "url": "https://claude.com/changelog"
+            },
+            {
+              "label": "Claude Platform release notes",
+              "url": "https://platform.claude.com/docs/en/release-notes/api"
+            }
+          ]
+        }
+      ],
+      "skipped": "Anthropic's risk report update, admin and enterprise security features, and the Slack and Microsoft 365 connector items."
+    },
     {
       "date": "2026-12-09",
       "title": "A new model to test, and old model names to clean out",
@@ -27,11 +151,20 @@
             "Run that agent once on a small task to confirm it starts."
           ],
           "words": [
-            { "term": "Frontmatter", "meaning": "The settings block between the --- lines at the top of an agent or skill file. The model: line lives there." },
-            { "term": "Retired model", "meaning": "A model Anthropic has switched off. Requests that name it fail rather than falling back to a newer one." }
+            {
+              "term": "Frontmatter",
+              "meaning": "The settings block between the --- lines at the top of an agent or skill file. The model: line lives there."
+            },
+            {
+              "term": "Retired model",
+              "meaning": "A model Anthropic has switched off. Requests that name it fail rather than falling back to a newer one."
+            }
           ],
           "sources": [
-            { "label": "Claude Platform release notes (Nov 23 and Nov 30)", "url": "https://platform.claude.com/docs/en/release-notes/api" }
+            {
+              "label": "Claude Platform release notes (Nov 23 and Nov 30)",
+              "url": "https://platform.claude.com/docs/en/release-notes/api"
+            }
           ]
         },
         {
@@ -51,11 +184,20 @@
             "Compare the output quality and the cost shown in the usage view. Keep whichever wins."
           ],
           "words": [
-            { "term": "Orchestrator", "meaning": "The main agent that splits a big task into pieces and sends them to subagents, then combines the results." },
-            { "term": "Effort", "meaning": "How hard the model thinks before answering. Higher effort means better reasoning but more tokens. Claude Code defaults to medium." }
+            {
+              "term": "Orchestrator",
+              "meaning": "The main agent that splits a big task into pieces and sends them to subagents, then combines the results."
+            },
+            {
+              "term": "Effort",
+              "meaning": "How hard the model thinks before answering. Higher effort means better reasoning but more tokens. Claude Code defaults to medium."
+            }
           ],
           "sources": [
-            { "label": "Introducing Claude Fable 5.2 and Mythos 5.2", "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2" }
+            {
+              "label": "Introducing Claude Fable 5.2 and Mythos 5.2",
+              "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+            }
           ]
         },
         {
@@ -73,11 +215,20 @@
             "Only add it to projects that actually need it."
           ],
           "words": [
-            { "term": "Allow rule", "meaning": "A line in settings that pre-approves a kind of command, so Claude runs it without asking you first." },
-            { "term": "Headless run", "meaning": "A run with no person watching, like a scheduled task. Any question it asks goes unanswered." }
+            {
+              "term": "Allow rule",
+              "meaning": "A line in settings that pre-approves a kind of command, so Claude runs it without asking you first."
+            },
+            {
+              "term": "Headless run",
+              "meaning": "A run with no person watching, like a scheduled task. Any question it asks goes unanswered."
+            }
           ],
           "sources": [
-            { "label": "Claude Code changelog (version 2.1.340)", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" }
+            {
+              "label": "Claude Code changelog (version 2.1.340)",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
           ]
         },
         {
@@ -90,10 +241,16 @@
           ],
           "why": "Long skills like the humanizer pass or a design skill could now finish on their own while you do something else, which matters when you run several projects in one day.",
           "words": [
-            { "term": "Skill", "meaning": "A folder with instructions Claude loads when a task matches its description, like a reusable playbook." }
+            {
+              "term": "Skill",
+              "meaning": "A folder with instructions Claude loads when a task matches its description, like a reusable playbook."
+            }
           ],
           "sources": [
-            { "label": "Claude Code changelog", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" }
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
           ]
         },
         {
@@ -109,8 +266,14 @@
           ],
           "why": "Nothing to change. If a scheduled task misbehaved last month, try it again before digging in, because it may already be fixed.",
           "sources": [
-            { "label": "Claude Code changelog", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" },
-            { "label": "Claude apps changelog", "url": "https://claude.com/changelog" }
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            },
+            {
+              "label": "Claude apps changelog",
+              "url": "https://claude.com/changelog"
+            }
           ]
         }
       ],
