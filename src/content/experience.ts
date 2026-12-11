@@ -29,8 +29,8 @@ export const jobs: Job[] = [
         "es": "Generé más de US$760K en ingresos por colocación y aumenté la base de clientes en un 200% con más de 30 colocaciones especializadas de talento en IA y finanzas; lideré la expansión a talento de 14 países."
       },
       {
-        "en": "Deployed the sales stack (Jasper, Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) and built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
-        "es": "Implementé el stack comercial (Jasper, Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) y convertí LinkedIn en el canal número 1 de nuevos negocios de la empresa con contenido orgánico y prospección."
+        "en": "Deployed the sales stack (Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) and built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
+        "es": "Implementé el stack comercial (Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) y convertí LinkedIn en el canal número 1 de nuevos negocios de la empresa con contenido orgánico y prospección."
       }
     ]
   },
@@ -168,8 +168,8 @@ export const skills: { label: Pair; text: Pair }[] = [
       "es": "Automatización, GTM y ventas"
     },
     "text": {
-      "en": "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing.",
-      "es": "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gestión de pipeline, liderazgo de equipos (8 SDRs), negociación y cierre."
+      "en": "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing.",
+      "es": "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gestión de pipeline, liderazgo de equipos (8 SDRs), negociación y cierre."
     }
   },
   {
