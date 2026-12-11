@@ -77,9 +77,9 @@ ALSO_BUILT = ("<b>Tambi&eacute;n constru&iacute;:</b> equipo de 14 agentes de op
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los &Aacute;ngeles (remoto desde Latinoam&eacute;rica)", "mar. 2021 - actualidad", [
-        "Introduje flujos de IA ag&eacute;ntica en la operaci&oacute;n de SDR y capacit&eacute; al equipo para usarlos: 75% m&aacute;s de eficiencia operativa, con un equipo de 2 personas que maneja el volumen de un equipo tradicional de 8 SDR.",
+        "Introduje flujos de IA ag&eacute;ntica en la operaci&oacute;n de SDR y capacit&eacute; al equipo para usarlos, de modo que un equipo de 2 personas maneja el volumen de un equipo tradicional de 8 SDR.",
         "Constru&iacute; el agente de investigaci&oacute;n y prospecci&oacute;n descrito arriba; una persona revisa y env&iacute;a cada mensaje.",
-        "Gener&eacute; entre US$760K y US$950K+ en ingresos por colocaci&oacute;n y aument&eacute; la base de clientes en un 200% con m&aacute;s de 30 colocaciones especializadas de talento en IA y finanzas; lider&eacute; la expansi&oacute;n a 14 pa&iacute;ses.",
+        "Gener&eacute; m&aacute;s de US$760K en ingresos por colocaci&oacute;n y aument&eacute; la base de clientes en un 200% con m&aacute;s de 30 colocaciones especializadas de talento en IA y finanzas; lider&eacute; la expansi&oacute;n a talento de 14 pa&iacute;ses.",
         "Convert&iacute; LinkedIn en el principal canal de nuevos negocios de la empresa con contenido org&aacute;nico y prospecci&oacute;n.",
     ]),
     ("Fundador y AI Builder (medio tiempo)", "77Rentals (rentas cortas en Cartagena, Santa Marta y Bogot&aacute;)", "2022 - actualidad", [
@@ -111,7 +111,7 @@ SKILLS = [
     ("Implementaci&oacute;n de IA", "levantamiento de requerimientos, dise&ntilde;o de soluciones, prototipos/POC, QA y evaluaci&oacute;n, monitoreo y alertas, control de costos, capacitaci&oacute;n y adopci&oacute;n de usuarios, gesti&oacute;n de stakeholders"),
     ("Ingenier&iacute;a e infraestructura (con Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux y systemd, VMs en GCP, Raspberry Pi, GitHub Actions, pruebas automatizadas (Vitest, pytest)"),
     ("Automatizaci&oacute;n de flujos de trabajo, GTM y ventas", "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gesti&oacute;n de pipeline, liderazgo de equipos (8 SDR), negociaci&oacute;n y cierre, contrataci&oacute;n p&uacute;blica en Colombia"),
-    ("Idiomas", "Espa&ntilde;ol (Nativo), Ingl&eacute;s (Fluido, profesional)"),
+    ("Idiomas", "Espa&ntilde;ol e ingl&eacute;s (ambos nativos)"),
 ]
 
 RULE = colors.HexColor('#d5d5d5')

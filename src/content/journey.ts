@@ -309,8 +309,8 @@ export const chapters: Chapter[] = [
     "paras": [
       {
         "text": {
-          "en": "As Head of Sales at Thankz, I grew the customer base 200%, generating $760K-$950K+ in placement revenue through 30+ specialized AI and finance placements. I built an 8-person SDR team, then introduced agentic AI workflows that drove a 75% efficiency gain, letting a lean 2-person team do the work of 8. Along the way, I expanded operations into 14 countries.",
-          "es": "Como Head of Sales en Thankz, hice crecer la base de clientes 200%, generando entre US$760K y US$950K+ en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé un equipo de 8 SDRs, y luego introduje flujos de trabajo con IA agéntica que generaron un 75% de eficiencia, permitiendo que un equipo ágil de 2 personas hiciera el trabajo de 8. En el camino, expandí operaciones a 14 países."
+          "en": "As Head of Sales at Thankz, I grew the customer base 200%, generating $760K+ in placement revenue through 30+ specialized AI and finance placements. I built an 8-person SDR team, then introduced agentic AI workflows that let a lean 2-person team do the work of 8. Along the way, I expanded our talent pool to 14 countries.",
+          "es": "Como Head of Sales en Thankz, aumenté la base de clientes en un 200%, generando más de US$760K en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé un equipo de 8 SDRs, y luego introduje flujos de trabajo con IA agéntica que permitieron que un equipo ágil de 2 personas hiciera el trabajo de 8. En el camino, amplié nuestra base de talento a 14 países."
         }
       }
     ]

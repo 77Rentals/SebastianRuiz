@@ -145,12 +145,12 @@ export const results = {
     es: 'Un equipo de 2 con la producción de un equipo de 8 SDRs.',
   },
   teamNote: {
-    en: 'At Thankz Global Staffing I brought agentic AI workflows into SDR operations and trained the team on them. Operational efficiency went up 75%.',
-    es: 'En Thankz Global Staffing introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos. La eficiencia operativa subió 75%.',
+    en: 'At Thankz Global Staffing I brought agentic AI workflows into SDR operations and trained the team on them.',
+    es: 'En Thankz Global Staffing introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos.',
   },
   figures: [
     {
-      figure: { en: '$760K–$950K+', es: 'US$760K–US$950K+' },
+      figure: { en: '$760K+', es: 'US$760K+' },
       text: { en: 'Placement revenue generated at Thankz Global Staffing', es: 'Ingresos por colocación generados en Thankz Global Staffing' },
     },
     {

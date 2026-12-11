@@ -76,9 +76,9 @@ ALSO_BUILT = ("<b>Also built:</b> a 14-agent operations team; multi-agent video 
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los Angeles (Remote from LATAM)", "Mar 2021 - Present", [
-        "Introduced agentic AI workflows into SDR operations and trained the team on them: a 75% increase in operational efficiency, with a 2-person team handling the output of a traditional 8-person SDR org.",
+        "Introduced agentic AI workflows into SDR operations and trained the team on them, so a 2-person team handled the output of a traditional 8-person SDR org.",
         "Built the sales research and outreach agent above; a person reviews and sends every message.",
-        "Generated $760K-$950K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion into 14 countries.",
+        "Generated $760K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion to talent from 14 countries.",
         "Built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
     ]),
     ("Founder &amp; AI Builder (Part-Time)", "77Rentals (short-term rentals in Cartagena, Santa Marta and Bogot&aacute;)", "2022 - Present", [
@@ -110,7 +110,7 @@ SKILLS = [
     ("AI implementation", "requirements gathering, solution design, prototype/POC, QA and evaluation, monitoring and alerting, cost controls, user training and adoption, stakeholder management"),
     ("Engineering &amp; Infra (built with Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux and systemd, GCP VMs, Raspberry Pi, GitHub Actions, automated tests (Vitest, pytest)"),
     ("Workflow automation, GTM &amp; Sales", "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing, Colombian government contracting"),
-    ("Languages", "Spanish (Native), English (Fluent, professional)"),
+    ("Languages", "Spanish and English (both native)"),
 ]
 
 RULE = colors.HexColor('#d5d5d5')

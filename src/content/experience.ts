@@ -17,16 +17,16 @@ export const jobs: Job[] = [
     },
     "points": [
       {
-        "en": "Introduced agentic AI workflows into SDR operations and trained the team on them: a 75% increase in operational efficiency, with a 2-person team handling the output of a traditional 8-person SDR org.",
-        "es": "Introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos: 75% más de eficiencia operativa, con un equipo de 2 personas manejando la producción de un equipo tradicional de 8 SDRs."
+        "en": "Introduced agentic AI workflows into SDR operations and trained the team on them, so a 2-person team handled the output of a traditional 8-person SDR org.",
+        "es": "Introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos, de modo que un equipo de 2 personas manejando la producción de un equipo tradicional de 8 SDRs."
       },
       {
         "en": "Built a Claude Code agent that researches each hiring lead, verifies the email in Apollo and drafts outreach in the house voice. A person reviews and sends every message.",
         "es": "Construí un agente de Claude Code que investiga cada lead, verifica el correo en Apollo y redacta el mensaje de prospección con la voz de la empresa. Una persona revisa y envía cada mensaje."
       },
       {
-        "en": "Generated $760K–$950K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion into 14 countries.",
-        "es": "Generé entre US$760K y US$950K+ en ingresos por colocación y aumenté la base de clientes en un 200% con más de 30 colocaciones especializadas de talento en IA y finanzas; lideré la expansión a 14 países."
+        "en": "Generated $760K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion to talent from 14 countries.",
+        "es": "Generé más de US$760K en ingresos por colocación y aumenté la base de clientes en un 200% con más de 30 colocaciones especializadas de talento en IA y finanzas; lideré la expansión a talento de 14 países."
       },
       {
         "en": "Deployed the sales stack (Jasper, Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) and built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
@@ -188,8 +188,8 @@ export const skills: { label: Pair; text: Pair }[] = [
       "es": "Idiomas"
     },
     "text": {
-      "en": "Spanish (native), English (fluent, professional).",
-      "es": "Español (nativo), inglés (fluido, profesional)."
+      "en": "Spanish and English, both native.",
+      "es": "Español e inglés, ambos nativos."
     }
   }
 ]
