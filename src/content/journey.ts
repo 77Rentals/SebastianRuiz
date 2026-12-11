@@ -56,7 +56,7 @@ export const chapters: Chapter[] = [
       {
         "text": {
           "en": "Criminology gave way to international business, and a scrappy sustainability venture called 'No More Plastic.' We took 2nd place in a Tampa pitch competition. First taste of building something from nothing.",
-          "es": "La criminología le dio paso a los negocios internacionales, y a un emprendimiento de sostenibilidad llamado 'No More Plastic.' Ganamos el segundo lugar en una competencia de pitch en Tampa. Mi primer sabor de construir algo desde cero."
+          "es": "La criminología le dio paso a los negocios internacionales, y a un emprendimiento de sostenibilidad llamado 'No More Plastic.' Ganamos el segundo lugar en una competencia de pitch en Tampa. La primera vez que construí algo desde cero."
         }
       }
     ],
@@ -277,8 +277,8 @@ export const chapters: Chapter[] = [
     "paras": [
       {
         "text": {
-          "en": "Joined Virtual Emily, then Thankz Talent Solutions, placing top Colombian talent with American and European companies. Remote work before 'remote-first' was even a category.",
-          "es": "Me uní a Virtual Emily, y luego a Thankz Talent Solutions, colocando el mejor talento colombiano en empresas de EE. UU. y Europa. Trabajo remoto antes de que 'remote-first' fuera siquiera una categoría."
+          "en": "Joined Virtual Emily, then Thankz Global Staffing, placing top Colombian talent with American and European companies. Remote work before 'remote-first' was even a category.",
+          "es": "Me uní a Virtual Emily, y luego a Thankz Global Staffing, colocando el mejor talento colombiano en empresas de EE. UU. y Europa. Trabajo remoto antes de que 'remote-first' fuera siquiera una categoría."
         }
       }
     ],
@@ -288,8 +288,8 @@ export const chapters: Chapter[] = [
         {
           "src": "/assets/thankz-logo.svg",
           "alt": {
-            "en": "Thankz Talent Solutions logo",
-            "es": "Logo de Thankz Talent Solutions"
+            "en": "Thankz Global Staffing logo",
+            "es": "Logo de Thankz Global Staffing"
           },
           "w": 400,
           "h": 175
@@ -310,7 +310,7 @@ export const chapters: Chapter[] = [
       {
         "text": {
           "en": "As Head of Sales at Thankz, I grew the customer base 200%, generating $760K-$950K+ in placement revenue through 30+ specialized AI and finance placements. I built an 8-person SDR team, then introduced agentic AI workflows that drove a 75% efficiency gain, letting a lean 2-person team do the work of 8. Along the way, I expanded operations into 14 countries.",
-          "es": "Como Head of Sales en Thankz, hice crecer la base de clientes 200%, generando entre $760K y $950K+ en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé un equipo de 8 SDRs, y luego introduje flujos de trabajo con IA agéntica que generaron un 75% de eficiencia, permitiendo que un equipo ágil de 2 personas hiciera el trabajo de 8. En el camino, expandí operaciones a 14 países."
+          "es": "Como Head of Sales en Thankz, hice crecer la base de clientes 200%, generando entre US$760K y US$950K+ en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé un equipo de 8 SDRs, y luego introduje flujos de trabajo con IA agéntica que generaron un 75% de eficiencia, permitiendo que un equipo ágil de 2 personas hiciera el trabajo de 8. En el camino, expandí operaciones a 14 países."
         }
       }
     ]
@@ -327,8 +327,8 @@ export const chapters: Chapter[] = [
     "paras": [
       {
         "text": {
-          "en": "I work at Thankz during the week, and 77Rentals is where I build. It runs on AI agents I wrote: a WhatsApp agent that answers my partners from live booking data and only changes a reservation when one of us confirms, and 14 Claude Code subagents that watch our channels, prices, guest experience and every automation. On the side I tinker with Raspberry Pis: an autonomous video-clip pipeline, a team of agents that makes animated explainer videos, and a talking portrait that answers guests in its own voice. 77Rentals is part of Claude Startups, Anthropic's program for early-stage founders.",
-          "es": "Trabajo en Thankz entre semana, y 77Rentals es donde construyo. Funciona con agentes de IA que escribí: un agente de WhatsApp que les responde a mis socios con datos de reservas en vivo y solo cambia una reserva cuando uno de nosotros confirma, y 14 subagentes de Claude Code que vigilan nuestros canales, precios, la experiencia del huésped y cada automatización. Aparte, experimento con Raspberry Pi: un pipeline autónomo de clips de video, un equipo de agentes que produce videos animados explicativos y un retrato parlante que les responde a los huéspedes con su propia voz. 77Rentals hace parte de Claude Startups, el programa de Anthropic para fundadores en etapa temprana."
+          "en": "I work at Thankz during the week, and 77Rentals is where I build. It runs on AI agents I wrote: a WhatsApp agent that answers my partners from live booking data and only changes a reservation when one of us confirms, and 14 specialized Claude Code agents that watch our channels, prices, guest experience and every automation. On the side I tinker with Raspberry Pis: an autonomous video-clip pipeline, a team of agents that makes animated explainer videos, and a talking portrait that answers guests in its own voice. 77Rentals is part of Claude Startups, Anthropic's program for early-stage founders.",
+          "es": "Trabajo en Thankz entre semana, y 77Rentals es donde construyo. Funciona con agentes de IA que escribí: un agente de WhatsApp que les responde a mis socios con datos de reservas en tiempo real y solo cambia una reserva cuando uno de nosotros confirma, y 14 agentes especializados de Claude Code que vigilan nuestros canales, precios, la experiencia del huésped y cada automatización. Aparte, experimento con Raspberry Pi: un pipeline autónomo de clips de video, un equipo de agentes que produce videos animados explicativos y un retrato parlante que les responde a los huéspedes con su propia voz. 77Rentals hace parte de Claude Startups, el programa de Anthropic para fundadores en etapa temprana."
         }
       }
     ],

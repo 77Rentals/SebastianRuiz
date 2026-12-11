@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react'
 import { earlier, jobs, skills } from '@/content/experience'
-import { beyondTeaser, credentials, experience } from '@/content/site'
-import { buttonVariants } from '@/components/ui/button'
+import { credentials, experience } from '@/content/site'
 import { useLang } from '@/lib/lang'
 
 function Row({ when, where, title, children }: { when: string; where: ReactNode; title: string; children: ReactNode }) {
@@ -91,34 +90,6 @@ export function Credentials() {
               </div>
             ))}
           </dl>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-export function BeyondTeaser() {
-  const { t } = useLang()
-  return (
-    <section id="beyond" className="band bg-surface">
-      <div className="wrap grid items-center gap-[clamp(24px,5vw,64px)] md:grid-cols-[300px_minmax(0,1fr)]">
-        <img
-          src="/assets/seb-cosmo.jpg"
-          width={854}
-          height={1280}
-          alt={t(beyondTeaser.alt)}
-          loading="lazy"
-          decoding="async"
-          className="aspect-[16/10] w-full rounded-lg object-cover object-[50%_30%] md:aspect-square"
-        />
-        <div>
-          <p className="display max-w-[28ch] text-[clamp(1.4rem,1.1rem+1.5vw,2.2rem)] leading-[1.15] font-semibold tracking-[-0.02em]">
-            {t(beyondTeaser.big)}
-          </p>
-          <p className="mt-3.5 max-w-[56ch] text-ink-soft">{t(beyondTeaser.small)}</p>
-          <a href="/journey.html" className={buttonVariants({ variant: 'outline', className: 'mt-[22px]' })}>
-            {t(beyondTeaser.cta)}
-          </a>
         </div>
       </div>
     </section>

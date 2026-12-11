@@ -17,7 +17,10 @@ export function LangToggle() {
       {(['en', 'es'] as const).map((code) => (
         <span
           key={code}
-          className={cn('rounded-full px-2.5 py-1 uppercase', lang === code ? 'bg-ink text-white' : 'text-ink-soft')}
+          className={cn(
+            'rounded-full px-2 py-1 uppercase transition-colors sm:px-2.5',
+            lang === code ? 'bg-ink text-white' : 'text-ink-soft',
+          )}
         >
           {code}
         </span>
@@ -55,8 +58,8 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
         {t(nav.skip)}
       </a>
       <header className={cn('sticky top-0 z-50 border-b bg-paper transition-colors', stuck ? 'border-line' : 'border-transparent')}>
-        <div className="wrap relative flex min-h-[66px] items-center gap-3 sm:gap-5">
-          <a href="/" className="display mr-auto text-xl whitespace-nowrap no-underline">
+        <div className="wrap relative flex min-h-[66px] items-center gap-2 sm:gap-4">
+          <a href="/" className="display mr-auto text-lg whitespace-nowrap no-underline sm:text-xl">
             Sebastian Ruiz
           </a>
           <nav
@@ -78,19 +81,30 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
                   onClick={() => setOpen(false)}
                   className={cn(
                     'font-medium whitespace-nowrap no-underline max-xl:border-b max-xl:border-line max-xl:px-1 max-xl:py-3.5 max-xl:text-lg',
-                    'xl:rounded-md xl:px-3 xl:py-2 xl:text-[0.975rem] xl:hover:bg-ink/[0.07]',
-                    current && 'max-xl:font-bold xl:rounded-none xl:shadow-[inset_0_-2px_0_var(--color-ink)]',
+                    'xl:px-3 xl:py-2 xl:text-[0.975rem]',
+                    current && 'max-xl:font-bold',
                   )}
                 >
-                  {t(item.label)}
+                  <span className={cn('xl:underline-reveal', current && 'xl:after:!scale-x-100')}>{t(item.label)}</span>
                 </a>
               )
             })}
+            <a
+              href={t(links.cv)}
+              download
+              onClick={() => setOpen(false)}
+              className={cn(buttonVariants(), 'mt-4 xl:hidden')}
+            >
+              <Download className="size-4" aria-hidden />
+              {t(nav.downloadCv)}
+            </a>
           </nav>
           <LangToggle />
-          <a href={t(links.cv)} download className={cn(buttonVariants({ size: 'sm' }), 'max-xl:hidden')}>
+          {/* The CV is one tap away at every width: full label on wide screens, "CV" below. */}
+          <a href={t(links.cv)} download aria-label={t(nav.downloadCv)} className={cn(buttonVariants({ size: 'sm' }), 'max-sm:px-3')}>
             <Download className="size-4" aria-hidden />
-            {t(nav.downloadCv)}
+            <span className="xl:hidden">{t(nav.cvShort)}</span>
+            <span className="max-xl:hidden">{t(nav.downloadCv)}</span>
           </a>
           <button
             type="button"
@@ -98,7 +112,7 @@ export function Header({ page }: { page: 'home' | 'journey' }) {
             aria-expanded={open}
             aria-label={t(nav.menu)}
             onClick={() => setOpen((o) => !o)}
-            className="inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface xl:hidden"
+            className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg border border-line bg-surface xl:hidden"
           >
             {open ? <X className="size-5" aria-hidden /> : <Menu className="size-5" aria-hidden />}
           </button>

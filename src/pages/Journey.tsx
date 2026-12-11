@@ -2,7 +2,7 @@ import { Contact, Footer } from '@/components/Contact'
 import { Header } from '@/components/Header'
 import { buttonVariants } from '@/components/ui/button'
 import { chapters } from '@/content/journey'
-import { beyondTeaser, journey, links } from '@/content/site'
+import { journey, links } from '@/content/site'
 import type { Chapter, Shot } from '@/content/types'
 import { useHashScroll } from '@/lib/hooks'
 import { useLang } from '@/lib/lang'
@@ -115,6 +115,10 @@ export function Journey() {
               <footer className="mt-4 font-semibold">Mark Twain</footer>
             </blockquote>
             <p className="mt-[22px] max-w-[56ch] animate-rise text-[1.15rem] text-ink-soft [animation-delay:160ms]">{t(journey.sub)}</p>
+            <div className="mt-[clamp(28px,4vw,44px)] max-w-[68ch] animate-rise rounded-lg border-l-4 border-human bg-surface px-[clamp(18px,3vw,28px)] py-5 [animation-delay:200ms]">
+              <h2 className="text-[0.95rem] font-semibold">{t(journey.shortTitle)}</h2>
+              <p className="mt-2 text-[1.06rem]">{journey.short.map(t).join(' ')}</p>
+            </div>
             <ol className="mt-[clamp(36px,5vw,60px)] grid animate-rise [animation-delay:240ms] max-sm:ml-[7px] max-sm:border-l-2 max-sm:border-ink sm:grid-cols-5 sm:border-t-2 sm:border-ink">
               {journey.route.map((stop, i) => (
                 <li
@@ -139,7 +143,7 @@ export function Journey() {
               src="/assets/seb-cosmo.jpg"
               width={854}
               height={1280}
-              alt={t(beyondTeaser.alt)}
+              alt={t(journey.aboutAlt)}
               loading="lazy"
               decoding="async"
               className="aspect-[4/3] w-full rounded-lg object-cover object-[50%_30%] md:aspect-[4/5]"
@@ -188,7 +192,7 @@ export function Journey() {
             </div>
             <ul className="mt-3.5 grid gap-3.5 md:grid-cols-2">
               {journey.others.map((o) => (
-                <li key={o.title.en} className="rounded-lg bg-paper px-6 py-[22px]">
+                <li key={o.title.en} className="lift rounded-lg bg-paper px-6 py-[22px]">
                   <h3 className="display text-[1.3rem] leading-[1.15] tracking-[-0.02em]">{t(o.title)}</h3>
                   <p className="mt-2 text-ink-soft">{t(o.text)}</p>
                 </li>
@@ -199,7 +203,7 @@ export function Journey() {
 
         <Contact page="journey" />
       </main>
-      <Footer />
+      <Footer page="journey" />
     </>
   )
 }
