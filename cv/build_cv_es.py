@@ -43,106 +43,74 @@ story = []
 styles.add(ParagraphStyle('SystemItem', fontName='Helvetica', fontSize=9.3, leading=12.6,
                            textColor=BULLET, spaceAfter=4))
 
-HEADLINE = ('L&iacute;der de Implementaci&oacute;n y Automatizaci&oacute;n con IA | Construyo agentes de IA en '
-            'producci&oacute;n con Claude Code y la API de Claude | Biling&uuml;e EN/ES | LATAM')
+HEADLINE = ('Implementaci&oacute;n y automatizaci&oacute;n con IA | Agentes de IA (Claude Code, API de Claude) | '
+            'L&iacute;der comercial B2B | EN/ES')
 
-L_SUMMARY, L_SYSTEMS, L_EXPERIENCE = 'RESUMEN', 'SISTEMAS DE IA SELECCIONADOS', 'EXPERIENCIA'
+L_SUMMARY, L_SYSTEMS, L_EXPERIENCE = 'PERFIL PROFESIONAL', 'SISTEMAS DE IA DESTACADOS', 'EXPERIENCIA'
 L_EARLIER, L_EDUCATION, L_SKILLS = 'Experiencia anterior', 'EDUCACI&Oacute;N Y CERTIFICACIONES', 'HABILIDADES'
 
 SUMMARY = (
-    "Construyo agentes de IA y los pongo a trabajar dentro de la operaci&oacute;n real de un negocio: un agente "
-    "de WhatsApp que les responde a los socios de una empresa de rentas cortas con datos de reservas en "
-    "vivo, 24 subagentes propios de Claude Code que manejan canales, precios, monitoreo y producci&oacute;n de video, y pipelines "
-    "aut&oacute;nomos en una VM en la nube y en una Raspberry Pi. Todo lo que puede cambiar datos o gastar plata "
-    "sale con aprobaci&oacute;n humana, topes de gasto o modo de prueba. Detr&aacute;s hay m&aacute;s de 8 a&ntilde;os de "
-    "experiencia comercial y con clientes en EE. UU. y LATAM: como Head of Sales en Thankz Global Staffing "
-    "gener&eacute; entre $760K y $950K+ en ingresos por colocaci&oacute;n, crec&iacute; la base de clientes 200% y us&eacute; "
-    "flujos de IA ag&eacute;ntica para pasar de una operaci&oacute;n de 8 SDRs a un equipo de 2 personas con 75% "
-    "m&aacute;s de eficiencia. Biling&uuml;e (EN/ES), con experiencia frente a clientes C-level y logrando que "
-    "equipos no t&eacute;cnicos adopten herramientas nuevas.")
+    "En Thankz Global Staffing introduje flujos de IA ag&eacute;ntica y capacit&eacute; al equipo: "
+    "2 personas manejan el volumen de 8 SDR. Dise&ntilde;o, construyo y opero agentes "
+    "de IA en producci&oacute;n con Claude Code y la API de Claude, con aprobaci&oacute;n humana o topes de gasto "
+    "en lo que cambie datos o gaste dinero. M&aacute;s de 8 a&ntilde;os en ventas B2B "
+    "en EE.&nbsp;UU. y LATAM.")
 
 SYSTEMS = [
-    ("Agente de operaciones por WhatsApp de 77Rentals (en producci&oacute;n).",
-     "Responde en el grupo de socios consultas sobre reservas, disponibilidad, precios y saldos con datos "
-     "en vivo del PMS Stays, lee im&aacute;genes y PDF, y prepara borradores de cambios de reservas y pagos; "
-     "nada se escribe hasta que un socio confirma. Responde con notas de voz si se lo piden (ElevenLabs) y "
-     "transcribe los audios de las aseadoras, pero una nota de voz nunca cuenta como confirmaci&oacute;n. Un "
-     "monitor revisa la conexi&oacute;n con WhatsApp cada 5 minutos, reinicia el bot y manda una alerta al "
-     "celular con un diagn&oacute;stico escrito por Claude. TypeScript, Node.js, API de Claude (tool use, "
-     "visi&oacute;n), Baileys, systemd en una VM de GCP."),
-    ("Equipo de agentes de Claude Code para la operaci&oacute;n de 77Rentals.",
-     "14 subagentes escritos por m&iacute;: gestores de canal para Airbnb, Booking.com, Despegar y Stays, un "
-     "revenue manager, un probador de precios desde el lado del hu&eacute;sped, experiencia del hu&eacute;sped, un "
-     "project manager de operaciones que lleva un tablero &uacute;nico, redactores de contenido y un vigilante "
-     "de automatizaciones que comprueba que cada tarea programada, despliegue y feed de precios de verdad "
-     "est&aacute; corriendo. Adem&aacute;s, 3 skills propias con las que una persona no t&eacute;cnica del equipo produce "
-     "videos narrados (Remotion, ElevenLabs)."),
-    ("FRUTSclips, estudio de 9 agentes para videos animados explicativos.",
-     "Agentes de Claude Code producen videos animados cortos para TikTok: un editor de historia y un "
-     "probador de ganchos pulen el guion, un director de voz elige y dirige al narrador de ElevenLabs, un "
-     "revisor de frames hace QA de cada escena y otro revisa el video terminado como lo ver&iacute;a el "
-     "p&uacute;blico. Un runner renderiza y sube en la Raspberry Pi un trabajo a la vez, agentes de salud y "
-     "arreglos mantienen la Pi limpia (lista cerrada, primero en modo de prueba) y un agente de "
-     "anal&iacute;tica lee TikTok Studio cada semana. Yo reviso y publico cada video."),
-    ("fruts, pipeline aut&oacute;nomo de clips en una Raspberry Pi.",
-     "Encuentra los mejores momentos en videos de creadores y corta clips verticales con subt&iacute;tulos; una "
-     "segunda l&iacute;nea escribe y narra videos cortos. Python, API de Claude, Deepgram, ElevenLabs, ffmpeg, "
-     "timers de systemd; tope de 6 clips y unos $13 de APIs al d&iacute;a, y no publica nada por su cuenta."),
-    ("AI Scout, agente diario de oportunidades (desplegado en la Pi).",
-     "Cada ma&ntilde;ana Claude Code, limitado a buscar y leer en la web, encuentra eventos y programas de IA "
-     "que encajan con mi perfil, los ordena, descarta lo visto en 60 d&iacute;as y manda un resumen por "
-     "WhatsApp. Nunca se inscribe ni env&iacute;a formularios. Python est&aacute;ndar, timer de systemd, pruebas."),
-    ("Retrato M&aacute;gico, agente de voz en un retrato parlante (Raspberry Pi 4).",
-     "El hu&eacute;sped pregunta en voz alta y un personaje hecho con Claude le responde con su propia voz, en "
-     "espa&ntilde;ol o ingl&eacute;s: speech-to-text, Claude con b&uacute;squeda web, voz de ElevenLabs. "
-     "El audio del hu&eacute;sped nunca se guarda."),
-    ("StarbridgeCO, prototipo de inteligencia de contrataci&oacute;n p&uacute;blica.",
-     "Datos en vivo de SECOP II con b&uacute;squeda de oportunidades, res&uacute;menes de IA para decidir si licitar "
-     "e historial de adjudicaciones por entidad. Python, FastAPI, API de Claude."),
-    ("Automatizaci&oacute;n de comercio exterior (l&iacute;der del proyecto).",
-     "Lidero el reemplazo de un modelo en Excel/VBA por Python para los tr&aacute;mites de una empresa "
-     "manufacturera exportadora en el Plan Vallejo (MinCIT/VUCE). Yo defino los requerimientos y los "
-     "prompts, una desarrolladora escribe el c&oacute;digo y cada c&aacute;lculo se verifica contra el modelo anterior."),
+    ("Agente de operaciones por WhatsApp (en producci&oacute;n).",
+     "Responde con datos de reservas en tiempo real y prepara cambios que solo se guardan si una persona "
+     "confirma (un audio nunca cuenta). Monitoreo cada 5 min, reinicio autom&aacute;tico y alertas."),
+    ("Agente de investigaci&oacute;n y prospecci&oacute;n comercial (Thankz Global Staffing).",
+     "Un agente de Claude Code investiga cada lead, verifica el correo en Apollo y redacta el mensaje con "
+     "el tono de la empresa; una persona revisa y env&iacute;a cada uno."),
+    ("Migraci&oacute;n de Excel/VBA a Python para tr&aacute;mites regulatorios (l&iacute;der de proyecto).",
+     "Plan Vallejo de una exportadora industrial: defino requerimientos y prompts, una "
+     "desarrolladora construye y cada c&aacute;lculo se concilia con el modelo anterior."),
+    ("Prototipo de inteligencia de contrataci&oacute;n p&uacute;blica (StarbridgeCO).",
+     "Datos abiertos de SECOP II en tiempo real: b&uacute;squeda de oportunidades, historial de "
+     "adjudicaciones por entidad y an&aacute;lisis de Claude para decidir si licitar. Python, FastAPI."),
 ]
 
-RUNNING = ("<b>Corriendo sin supervisi&oacute;n:</b> el agente de WhatsApp y su monitor de salud (GCP) y "
-           "los pipelines de la Raspberry Pi.")
+ALSO_BUILT = ("<b>Tambi&eacute;n constru&iacute;:</b> equipo de 14 agentes de operaciones; producci&oacute;n de "
+              "video multiagente con QA automatizado; flujo de clips con tope de gasto (6 clips y unos US$13 "
+              "de APIs al d&iacute;a); agente de investigaci&oacute;n programado; agente de voz biling&uuml;e.")
 
 JOBS = [
-    ("Head of Sales", "Thankz Global Staffing, Los &Aacute;ngeles (Remoto desde LATAM)", "Mar 2021 - Presente", [
-        "Introduje flujos de IA ag&eacute;ntica en la operaci&oacute;n de SDRs y capacit&eacute; al equipo para usarlos: 75% m&aacute;s de eficiencia operativa, con un equipo de 2 personas manejando la producci&oacute;n de un equipo tradicional de 8 SDRs.",
-        "Constru&iacute; un subagente de Claude Code que investiga leads, verifica correos y redacta la prospecci&oacute;n; una persona la env&iacute;a.",
-        "Gener&eacute; entre $760K y $950K+ en ingresos por colocaci&oacute;n y crec&iacute; la base de clientes 200% con m&aacute;s de 30 colocaciones especializadas de talento en IA y finanzas; lider&eacute; la expansi&oacute;n a 14 pa&iacute;ses.",
-        "Convert&iacute; LinkedIn en el canal n&uacute;mero 1 de nuevos negocios con contenido org&aacute;nico y prospecci&oacute;n.",
+    ("Head of Sales", "Thankz Global Staffing, Los &Aacute;ngeles (remoto desde Latinoam&eacute;rica)", "mar. 2021 - actualidad", [
+        "Introduje flujos de IA ag&eacute;ntica en la operaci&oacute;n de SDR y capacit&eacute; al equipo para usarlos: 75% m&aacute;s de eficiencia operativa, con un equipo de 2 personas que maneja el volumen de un equipo tradicional de 8 SDR.",
+        "Constru&iacute; el agente de investigaci&oacute;n y prospecci&oacute;n descrito arriba; una persona revisa y env&iacute;a cada mensaje.",
+        "Gener&eacute; entre US$760K y US$950K+ en ingresos por colocaci&oacute;n y aument&eacute; la base de clientes en un 200% con m&aacute;s de 30 colocaciones especializadas de talento en IA y finanzas; lider&eacute; la expansi&oacute;n a 14 pa&iacute;ses.",
+        "Convert&iacute; LinkedIn en el principal canal de nuevos negocios de la empresa con contenido org&aacute;nico y prospecci&oacute;n.",
     ]),
-    ("Fundador &amp; AI Builder (Medio Tiempo)", "77Rentals, Colombia", "2022 - Presente", [
-        "Opero un negocio de rentas cortas en Cartagena, Santa Marta y Bogot&aacute; con agentes de IA: el agente de WhatsApp en producci&oacute;n y 14 subagentes de Claude Code para canales, precios, experiencia del hu&eacute;sped, operaci&oacute;n y monitoreo.",
-        "Constru&iacute; 77rentals.com (React, TypeScript, Tailwind, Supabase): disponibilidad y precios en vivo desde la API de Stays, contratos de arrendamiento con firma electr&oacute;nica, un curso y un blog de IA biling&uuml;es, y un motor de precios con modo de prueba. Tambi&eacute;n constru&iacute; la app interna de Ops de los socios: pagos por estad&iacute;a, calendario por unidad, coordinaci&oacute;n de aseo con recordatorios autom&aacute;ticos a la aseadora y un chat con el agente de WhatsApp por texto o voz.",
-        "Miembro de Claude Startups, el programa de Anthropic para fundadores en etapa temprana ($45K al a&ntilde;o en beneficios).",
+    ("Fundador y AI Builder (medio tiempo)", "77Rentals (rentas cortas en Cartagena, Santa Marta y Bogot&aacute;)", "2022 - actualidad", [
+        "Dise&ntilde;&eacute;, constru&iacute; y opero los agentes de IA de la empresa: un agente de operaciones por WhatsApp en producci&oacute;n y 14 agentes especializados que auditan canales de venta y precios, redactan respuestas a hu&eacute;spedes y monitorean cada tarea programada.",
+        "Constru&iacute; 77rentals.com (React, TypeScript, Tailwind, Supabase) con disponibilidad y precios en tiempo real desde la API de Stays, contratos de arrendamiento con firma electr&oacute;nica y un motor de precios con modo de prueba, adem&aacute;s de la app interna de operaciones de los socios: pagos por estad&iacute;a, calendario por unidad, coordinaci&oacute;n de aseo con recordatorios autom&aacute;ticos y chat con el agente de WhatsApp por texto o voz.",
+        "Miembro de Claude Startups, el programa de Anthropic para fundadores en etapa temprana.",
         "Ofrezco consultor&iacute;a de IA para pymes colombianas (diagn&oacute;sticos, agentes de WhatsApp, bootcamps de Claude Code).",
     ]),
-    ("Consultor de Comercio Global", "SM Consulting, Bogot&aacute;, Colombia", "Abr 2020 - Dic 2023", [
-        "Gestion&eacute; y facilit&eacute; m&aacute;s de $70.6M en ventas de insumos m&eacute;dicos (tapabocas 3M, guantes quir&uacute;rgicos) durante la escasez global de EPP, conectando fabricantes chinos y coreanos con compradores en Colombia, EE. UU. y Catar.",
-        "Asesor&eacute; a startups en desarrollo de negocios, adquisici&oacute;n de clientes y entrada al mercado de EE. UU.",
+    ("Consultor de Comercio Internacional", "SM Consulting, Bogot&aacute;, Colombia", "abr. 2020 - dic. 2023 (independiente, en paralelo)", [
+        "Gestion&eacute; y facilit&eacute; m&aacute;s de US$70,6 M en ventas de insumos m&eacute;dicos (tapabocas 3M, guantes quir&uacute;rgicos) durante la escasez global de EPP, conectando fabricantes chinos y coreanos con compradores en Colombia, EE.&nbsp;UU. y Catar.",
+        "Asesor&eacute; a startups en desarrollo de negocios, adquisici&oacute;n de clientes, contrataci&oacute;n p&uacute;blica en Colombia y entrada al mercado de EE.&nbsp;UU.",
     ]),
 ]
 
 EARLIER = [
-    "<b>Gerente de Ventas</b>, Virtual Emily, Miami (Oct 2020 - Mar 2021): ventas en 5 l&iacute;neas de negocio en EE. UU.",
-    "<b>Gerente de Operaciones</b>, Hunter Logistix, Miami (Ene 2019 - May 2020): despacho en varios estados de EE. UU.",
-    "<b>Gerente de Log&iacute;stica</b>, Xtrategy Logistics, Tampa (Ene 2019 - Nov 2019): misi&oacute;n de 65 ejecutivos a Silicon Valley.",
-    "<b>Desarrollo de Negocios</b>, Vitae Spiritz, Shangh&aacute;i (May 2018 - Sep 2018): marcas colombianas en ferias, Taobao y WeChat.",
+    "<b>Gerente de Ventas</b>, Virtual Emily, Miami (oct. 2020 - mar. 2021): ventas en 5 l&iacute;neas de negocio en EE.&nbsp;UU.",
+    "<b>Gerente de Operaciones</b>, Hunter Logistix, Miami (ene. 2019 - may. 2020, en paralelo): operaciones de despacho en varios estados de EE.&nbsp;UU.",
+    "<b>Gerente de Log&iacute;stica</b>, Xtrategy Logistics, Tampa (ene. 2019 - nov. 2019): misi&oacute;n empresarial de 65 ejecutivos colombianos a Silicon Valley.",
+    "<b>Desarrollo de Negocios</b>, Vitae Spiritz, Shangh&aacute;i (may. 2018 - sep. 2018): marcas colombianas en ferias, Taobao y WeChat.",
 ]
 
 EDUCATION = [
-    "<b>B.S. Entrepreneurship &amp; International Business</b>, The University of Tampa, 2019, honores. "
-    "<b>MBA</b> (en pausa), Indiana Tech.",
+    "<b>B.S. Entrepreneurship &amp; International Business</b> (Emprendimiento y Negocios Internacionales), "
+    "The University of Tampa, 2019, con honores. <b>MBA</b> (en pausa), Indiana Tech.",
 ]
 
 SKILLS = [
-    ("IA ag&eacute;ntica", "Claude Code (subagentes y skills propios), API de Claude (tool use, entrada de im&aacute;genes y PDF, b&uacute;squeda web), tool use con aprobaci&oacute;n humana, agentes de navegador con Claude in Chrome, agentes de voz"),
-    ("Ingenier&iacute;a e infraestructura", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux y systemd, VMs en GCP, Raspberry Pi, GitHub Actions, pruebas automatizadas"),
-    ("Automatizaci&oacute;n, GTM y ventas", "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gesti&oacute;n de pipeline, liderazgo de equipos (8 SDRs), negociaci&oacute;n y cierre"),
+    ("Agentes de IA e integraci&oacute;n de LLM", "Claude Code (subagentes y skills propios), API de Claude (tool use, entrada de im&aacute;genes y PDF, b&uacute;squeda web), integraci&oacute;n de APIs, aprobaci&oacute;n humana (human-in-the-loop), ingenier&iacute;a de prompts, agentes de navegador con Claude in Chrome, agentes de voz (speech-to-text, ElevenLabs)"),
+    ("Implementaci&oacute;n de IA", "levantamiento de requerimientos, dise&ntilde;o de soluciones, prototipos/POC, QA y evaluaci&oacute;n, monitoreo y alertas, control de costos, capacitaci&oacute;n y adopci&oacute;n de usuarios, gesti&oacute;n de stakeholders"),
+    ("Ingenier&iacute;a e infraestructura (con Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux y systemd, VMs en GCP, Raspberry Pi, GitHub Actions, pruebas automatizadas (Vitest, pytest)"),
+    ("Automatizaci&oacute;n de flujos de trabajo, GTM y ventas", "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, social selling en LinkedIn, gesti&oacute;n de pipeline, liderazgo de equipos (8 SDR), negociaci&oacute;n y cierre, contrataci&oacute;n p&uacute;blica en Colombia"),
     ("Idiomas", "Espa&ntilde;ol (Nativo), Ingl&eacute;s (Fluido, profesional)"),
 ]
 
@@ -160,7 +128,7 @@ story.append(Paragraph(HEADLINE, styles['Headline']))
 story.append(Paragraph(
     '<link href="https://sebastianruiz.online/" color="#a5822f">https://sebastianruiz.online/</link> &nbsp;|&nbsp; '
     'sebastianrmconsulting@gmail.com &nbsp;|&nbsp; +57 350 205 3147 &nbsp;|&nbsp; '
-    'linkedin.com/in/juansruiz11 &nbsp;|&nbsp; Colombia (Remote)', styles['Contact']))
+    'linkedin.com/in/juansruiz11 &nbsp;|&nbsp; Colombia (remoto)', styles['Contact']))
 story.append(HRFlowable(width='100%', thickness=1.2, color=GOLD, spaceAfter=4))
 
 section(L_SUMMARY)
@@ -169,7 +137,7 @@ story.append(Paragraph(SUMMARY, styles['CVBody']))
 section(L_SYSTEMS)
 for name, text in SYSTEMS:
     story.append(Paragraph(f'<b>{name}</b> {text}', styles['SystemItem']))
-story.append(Paragraph(RUNNING, styles['SystemItem']))
+story.append(Paragraph(ALSO_BUILT, styles['SystemItem']))
 
 section(L_EXPERIENCE)
 for title, org, dates, bullets in JOBS:

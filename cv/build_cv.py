@@ -43,82 +43,51 @@ story = []
 styles.add(ParagraphStyle('SystemItem', fontName='Helvetica', fontSize=9.3, leading=12.6,
                            textColor=BULLET, spaceAfter=4))
 
-HEADLINE = ('AI Implementation &amp; Automation Lead | Builds Production AI Agents with Claude Code '
-            '&amp; the Claude API | Bilingual EN/ES | LATAM')
+HEADLINE = ('AI Implementation &amp; Automation | Production AI agents (Claude Code, Claude API) | '
+            'B2B Sales Leader | EN/ES')
 
 L_SUMMARY, L_SYSTEMS, L_EXPERIENCE = 'SUMMARY', 'SELECTED AI SYSTEMS', 'EXPERIENCE'
 L_EARLIER, L_EDUCATION, L_SKILLS = 'Earlier experience', 'EDUCATION &amp; CERTIFICATIONS', 'SKILLS'
 
 SUMMARY = (
-    "I build AI agents and put them to work inside real business operations: a WhatsApp agent that answers "
-    "a rental business's partners from live booking data, 24 custom Claude Code subagents that run "
-    "channels, pricing, monitoring and video production, and autonomous pipelines on a cloud VM and a Raspberry Pi. Anything "
-    "that can change data or spend money ships with human approval, spend caps or a dry-run mode. Behind "
-    "that are 8+ years of business and client work across the US and LATAM: as Head of Sales at Thankz "
-    "Global Staffing I generated $760K-$950K+ in placement revenue, grew the customer base 200% and used "
-    "agentic AI workflows to turn an 8-person SDR operation into a 2-person team running at 75% higher "
-    "efficiency. Bilingual (EN/ES), used to C-level clients and to getting non-technical teams to adopt "
-    "new tools.")
+    "At Thankz Global Staffing I introduced agentic AI workflows and trained the team on them: a team of 2 "
+    "handles the output of an 8-person SDR org. I design, build and operate production AI agents "
+    "with Claude Code and the Claude API, with human approval or spend caps on anything that changes data "
+    "or spends money. 8+ years of US and LATAM B2B sales.")
 
 SYSTEMS = [
-    ("77Rentals WhatsApp operations agent (in production).",
-     "Answers the partners' WhatsApp group about bookings, availability, prices and balances from live "
-     "Stays PMS data, reads images and PDFs, and drafts reservation and payment changes; nothing is "
-     "written until a partner confirms. Replies by voice note on request (ElevenLabs) and transcribes "
-     "the cleaners' audio, but a voice note never counts as a confirmation. A health monitor checks the "
-     "WhatsApp link every 5 minutes, restarts the bot and sends a phone alert with a Claude-written "
-     "diagnosis. TypeScript, Node.js, Claude API (tool use, vision), Baileys, systemd on a GCP VM."),
-    ("Claude Code agent team for 77Rentals operations.",
-     "14 custom subagents I wrote: channel managers for Airbnb, Booking.com, Despegar and Stays, a revenue "
-     "manager, a guest-side price tester, guest experience, an ops project manager that keeps one shared "
-     "tracker, content writers, and an automation watchdog that checks every scheduled job, deploy and "
-     "price feed is really running. Plus 3 custom skills that let a non-technical teammate produce "
-     "narrated videos (Remotion, ElevenLabs)."),
-    ("FRUTSclips, 9-agent studio for animated explainer videos.",
-     "Claude Code agents make short animated videos for TikTok: a story editor and a hook tester shape the "
-     "script, a voice director casts and directs the ElevenLabs narrator, a frame checker QAs every scene "
-     "and a watch checker reviews the finished render like a viewer. A runner renders and uploads on the "
-     "Raspberry Pi one job at a time, health and fix agents keep the Pi clean (fixed allowlist, dry run "
-     "first) and a weekly analytics agent reads TikTok Studio. I review and post every video."),
-    ("fruts, autonomous clip pipeline on a Raspberry Pi.",
-     "Finds the best moments in creator videos and cuts captioned vertical clips; a second lane scripts "
-     "and narrates short videos. Python, Claude API, Deepgram, ElevenLabs, ffmpeg, systemd timers; capped "
-     "at 6 clips and about $13 of API spend per day, and posts nothing on its own."),
-    ("AI Scout, daily opportunity agent (deployed to the Pi).",
-     "Each morning Claude Code, limited to web search and fetch, finds AI events and programs that match "
-     "my profile, ranks them, skips anything seen in 60 days and posts a digest to WhatsApp. It never "
-     "registers or submits anything. Stdlib Python, systemd timer, unit tests."),
-    ("Retrato M&aacute;gico, talking-portrait voice agent (Raspberry Pi 4).",
-     "A guest asks a question out loud and a Claude character answers in its own voice in English or "
-     "Spanish: speech-to-text, Claude with web search, ElevenLabs voice, Chromium kiosk. Guest audio is "
-     "never stored."),
-    ("StarbridgeCO, procurement intelligence prototype.",
-     "Live SECOP II public-contracting data (Colombia) with opportunity search, AI bid/no-bid briefs and "
-     "award history per entity. Python, FastAPI, Claude API."),
-    ("Trade-compliance automation (project lead).",
-     "Leading the replacement of an Excel/VBA model with Python for a manufacturing exporter's filings "
-     "under Colombia's Plan Vallejo program (MinCIT/VUCE). I define the requirements and prompts, a "
-     "developer writes the code, and every calculation is checked against the old model."),
+    ("WhatsApp operations agent on a live business system (in production).",
+     "Answers the team from live booking data and drafts changes written only after a person confirms "
+     "(a voice note never counts). 5-minute health check, auto-restart and phone alerts."),
+    ("Sales research and outreach agent (Thankz Global Staffing).",
+     "A Claude Code agent researches each hiring lead, verifies the email in Apollo and drafts outreach in "
+     "the house voice. A person reviews and sends every message."),
+    ("Excel/VBA-to-Python migration for regulatory filings (project lead).",
+     "Plan Vallejo filings (MinCIT/VUCE) for a manufacturing exporter: I own requirements and prompts, "
+     "a developer builds, and every calculation is reconciled against the old model."),
+    ("Public-procurement intelligence prototype (StarbridgeCO).",
+     "Live SECOP II open contracting data (Colombia) with opportunity search, award history per entity and "
+     "Claude-written bid/no-bid briefs. Python, FastAPI, Claude API."),
 ]
 
-RUNNING = ("<b>Running unattended:</b> the WhatsApp agent and its health monitor (GCP VM, systemd, "
-           "auto-update from GitHub) and the fruts and FRUTSclips pipelines (Raspberry Pi, systemd timers, "
-           "daily caps).")
+ALSO_BUILT = ("<b>Also built:</b> a 14-agent operations team; multi-agent video "
+              "production with automated QA; a cost-capped media pipeline (6 clips and ~$13 of API spend a "
+              "day); a scheduled research agent; a bilingual voice agent.")
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los Angeles (Remote from LATAM)", "Mar 2021 - Present", [
         "Introduced agentic AI workflows into SDR operations and trained the team on them: a 75% increase in operational efficiency, with a 2-person team handling the output of a traditional 8-person SDR org.",
-        "Built a Claude Code subagent that researches each hiring lead, verifies the email in Apollo and drafts outreach in the house voice. A person reviews and sends every message.",
+        "Built the sales research and outreach agent above; a person reviews and sends every message.",
         "Generated $760K-$950K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion into 14 countries.",
         "Built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
     ]),
-    ("Founder &amp; AI Builder (Part-Time)", "77Rentals, Colombia", "2022 - Present", [
-        "Run a short-term rental business in Cartagena, Santa Marta and Bogot&aacute; with AI agents: the WhatsApp agent in production and 14 Claude Code subagents for channels, pricing, guest experience, ops tracking and monitoring.",
-        "Built 77rentals.com (React, TypeScript, Tailwind, Supabase): live availability and prices from the Stays API, lease contracts with e-signature, a bilingual AI course and blog, and a pricing engine with a dry-run mode. Also built the partners' internal Ops app: payments per stay, a unit calendar, cleaning coordination with automatic reminders to the cleaner, and a chat with the WhatsApp agent by text or voice.",
-        "Member of Claude Startups, Anthropic's program for early-stage founders ($45K/yr in benefits).",
-        "Offer AI consulting to Colombian SMBs (diagnostic sprints, WhatsApp agents in 30 days, Claude Code bootcamps) and coach Airbnb hosts through a course and the GuestPass guest-guide product.",
+    ("Founder &amp; AI Builder (Part-Time)", "77Rentals (short-term rentals in Cartagena, Santa Marta and Bogot&aacute;)", "2022 - Present", [
+        "Designed, built and operate the company's AI agents: a production WhatsApp operations agent and 14 specialist agents that audit sales channels and pricing, draft guest replies and monitor every scheduled job.",
+        "Built 77rentals.com (React, TypeScript, Tailwind, Supabase) with live availability and prices from the Stays API, e-signed lease contracts and a pricing engine with a dry-run mode, plus the partners' internal Ops app: payments per stay, unit calendar, cleaning coordination with automatic reminders, and a text or voice chat with the WhatsApp agent.",
+        "Member of Claude Startups, Anthropic's program for early-stage founders.",
+        "Offer AI consulting to Colombian SMBs (diagnostic sprints, WhatsApp agents in 30 days, Claude Code bootcamps).",
     ]),
-    ("Global Trade Consultant", "SM Consulting, Bogot&aacute;, Colombia", "Apr 2020 - Dec 2023", [
+    ("Global Trade Consultant", "SM Consulting, Bogot&aacute;, Colombia", "Apr 2020 - Dec 2023 (freelance, concurrent)", [
         "Brokered and facilitated $70.6M+ in medical supply sales (3M masks, surgical gloves) during the global PPE shortage, connecting Chinese and Korean manufacturers with buyers in Colombia, the US and Qatar.",
         "Advised startups on business development, client acquisition, Colombian government contracting and US market entry.",
     ]),
@@ -126,7 +95,7 @@ JOBS = [
 
 EARLIER = [
     "<b>Sales Manager</b>, Virtual Emily, Miami (Oct 2020 - Mar 2021): sales across 5 business lines in the US.",
-    "<b>Operations Manager</b>, Hunter Logistix, Miami (Jan 2019 - May 2020): dispatch operations across several US states.",
+    "<b>Operations Manager</b>, Hunter Logistix, Miami (Jan 2019 - May 2020, concurrent): dispatch operations across several US states.",
     "<b>Logistics Manager</b>, Xtrategy Logistics, Tampa (Jan 2019 - Nov 2019): Silicon Valley mission for 65 Colombian executives.",
     "<b>Business Development</b>, Vitae Spiritz, Shanghai (May 2018 - Sep 2018): Colombian brands at trade fairs, Taobao and WeChat.",
 ]
@@ -137,9 +106,10 @@ EDUCATION = [
 ]
 
 SKILLS = [
-    ("Agentic AI", "Claude Code (custom subagents and skills), Claude API (tool use, vision and PDF input, web search), tool use with human approval, prompt engineering, browser agents with Claude in Chrome, voice agents (speech-to-text, ElevenLabs)"),
+    ("AI agents &amp; LLM integration", "Claude Code (custom subagents and skills), Claude API (tool use, vision and PDF input, web search), API integration, human-in-the-loop approval, prompt engineering, browser agents with Claude in Chrome, voice agents (speech-to-text, ElevenLabs)"),
+    ("AI implementation", "requirements gathering, solution design, prototype/POC, QA and evaluation, monitoring and alerting, cost controls, user training and adoption, stakeholder management"),
     ("Engineering &amp; Infra (built with Claude Code)", "TypeScript, Node.js, Python, FastAPI, React, Supabase, SQLite, Linux and systemd, GCP VMs, Raspberry Pi, GitHub Actions, automated tests (Vitest, pytest)"),
-    ("Automation, GTM &amp; Sales", "n8n, Make, Zapier, Jasper, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing, Colombian government contracting"),
+    ("Workflow automation, GTM &amp; Sales", "n8n, Make, Zapier, HubSpot, Apollo, ZoomInfo, Reply.io, Waalaxy, Tracker RMS, LinkedIn social selling, pipeline management, team leadership (8 SDRs), negotiation and closing, Colombian government contracting"),
     ("Languages", "Spanish (Native), English (Fluent, professional)"),
 ]
 
@@ -166,7 +136,7 @@ story.append(Paragraph(SUMMARY, styles['CVBody']))
 section(L_SYSTEMS)
 for name, text in SYSTEMS:
     story.append(Paragraph(f'<b>{name}</b> {text}', styles['SystemItem']))
-story.append(Paragraph(RUNNING, styles['SystemItem']))
+story.append(Paragraph(ALSO_BUILT, styles['SystemItem']))
 
 section(L_EXPERIENCE)
 for title, org, dates, bullets in JOBS:
