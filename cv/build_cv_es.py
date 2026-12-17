@@ -50,43 +50,41 @@ L_SUMMARY, L_SYSTEMS, L_EXPERIENCE = 'PERFIL PROFESIONAL', 'SISTEMAS DE IA DESTA
 L_EARLIER, L_EDUCATION, L_SKILLS = 'Experiencia anterior', 'EDUCACI&Oacute;N Y CERTIFICACIONES', 'HABILIDADES'
 
 SUMMARY = (
-    "En Thankz Global Staffing introduje flujos de IA ag&eacute;ntica y capacit&eacute; al equipo: "
-    "2 personas manejan el volumen de 8 SDR. Dise&ntilde;o, construyo y opero agentes "
-    "de IA en producci&oacute;n con Claude Code y la API de Claude, con aprobaci&oacute;n humana o topes de gasto "
-    "en lo que cambie datos o gaste dinero. M&aacute;s de 8 a&ntilde;os en ventas B2B "
-    "en EE.&nbsp;UU. y LATAM.")
+    "Dise&ntilde;o, construyo y opero agentes de IA en producci&oacute;n con Claude Code y la API de Claude, "
+    "y logro que los equipos los usen: los flujos de IA ag&eacute;ntica que introduje permiten que un equipo "
+    "comercial de 2 personas maneje el volumen de 8 SDR. Aprobaci&oacute;n humana o topes de gasto en lo que "
+    "cambie datos o gaste dinero. M&aacute;s de 8 a&ntilde;os en ventas B2B en EE.&nbsp;UU. y LATAM.")
 
 SYSTEMS = [
     ("Agente de operaciones por WhatsApp (en producci&oacute;n).",
-     "Responde con datos de reservas en tiempo real y prepara cambios que solo se guardan si una persona "
+     "Responde con datos del negocio en tiempo real y prepara cambios que solo se guardan si una persona "
      "confirma (un audio nunca cuenta). Monitoreo cada 5 min, reinicio autom&aacute;tico y alertas."),
-    ("Agente de investigaci&oacute;n y prospecci&oacute;n comercial (Thankz Global Staffing).",
+    ("Agente de investigaci&oacute;n y prospecci&oacute;n comercial.",
      "Un agente de Claude Code investiga cada lead, verifica el correo en Apollo y redacta el mensaje con "
      "el tono de la empresa; una persona revisa y env&iacute;a cada uno."),
     ("Migraci&oacute;n de Excel/VBA a Python para tr&aacute;mites regulatorios (l&iacute;der de proyecto).",
-     "Plan Vallejo de una exportadora industrial: defino requerimientos y prompts, una "
-     "desarrolladora construye y cada c&aacute;lculo se concilia con el modelo anterior."),
-    ("Prototipo de inteligencia de contrataci&oacute;n p&uacute;blica (StarbridgeCO).",
+     "Tr&aacute;mites de comercio exterior: defino requerimientos y prompts, una desarrolladora construye "
+     "y cada c&aacute;lculo se concilia con el modelo anterior antes del cambio."),
+    ("Prototipo de inteligencia de contrataci&oacute;n p&uacute;blica.",
      "Datos abiertos de SECOP II en tiempo real: b&uacute;squeda de oportunidades, historial de "
      "adjudicaciones por entidad y an&aacute;lisis de Claude para decidir si licitar. Python, FastAPI."),
 ]
 
 ALSO_BUILT = ("<b>Tambi&eacute;n constru&iacute;:</b> equipo de 14 agentes de operaciones; producci&oacute;n de "
               "video multiagente con QA automatizado; flujo de clips con tope de gasto (6 clips y unos US$13 "
-              "de APIs al d&iacute;a); agente de investigaci&oacute;n programado; agente de voz biling&uuml;e.")
+              "de APIs al d&iacute;a); agente de investigaci&oacute;n programado; agente de voz biling&uuml;e. "
+              "Tambi&eacute;n he construido con otras personas en sus propios entornos de Claude, que se mantienen en privado.")
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los &Aacute;ngeles (remoto desde Latinoam&eacute;rica)", "mar. 2021 - actualidad", [
-        "Introduje flujos de IA ag&eacute;ntica en la operaci&oacute;n de SDR y capacit&eacute; al equipo para usarlos, de modo que un equipo de 2 personas maneja el volumen de un equipo tradicional de 8 SDR.",
-        "Constru&iacute; el agente de investigaci&oacute;n y prospecci&oacute;n descrito arriba; una persona revisa y env&iacute;a cada mensaje.",
+        "Form&eacute; y lider&eacute; un equipo de 8 SDR.",
         "Gener&eacute; m&aacute;s de US$760K en ingresos por colocaci&oacute;n y aument&eacute; la base de clientes en un 200% con m&aacute;s de 30 colocaciones especializadas de talento en IA y finanzas; lider&eacute; la expansi&oacute;n a talento de 14 pa&iacute;ses.",
-        "Convert&iacute; LinkedIn en el principal canal de nuevos negocios de la empresa con contenido org&aacute;nico y prospecci&oacute;n.",
+        "Implement&eacute; el stack comercial (Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) y convert&iacute; LinkedIn en el principal canal de nuevos negocios de la empresa con contenido org&aacute;nico y prospecci&oacute;n.",
     ]),
-    ("Fundador y AI Builder (medio tiempo)", "77Rentals (rentas cortas en Cartagena, Santa Marta y Bogot&aacute;)", "2022 - actualidad", [
-        "Dise&ntilde;&eacute;, constru&iacute; y opero los agentes de IA de la empresa: un agente de operaciones por WhatsApp en producci&oacute;n y 14 agentes especializados que auditan canales de venta y precios, redactan respuestas a hu&eacute;spedes y monitorean cada tarea programada.",
-        "Constru&iacute; 77rentals.com (React, TypeScript, Tailwind, Supabase) con disponibilidad y precios en tiempo real desde la API de Stays, contratos de arrendamiento con firma electr&oacute;nica y un motor de precios con modo de prueba, adem&aacute;s de la app interna de operaciones de los socios: pagos por estad&iacute;a, calendario por unidad, coordinaci&oacute;n de aseo con recordatorios autom&aacute;ticos y chat con el agente de WhatsApp por texto o voz.",
+    ("Fundador y AI Builder (medio tiempo)", "77Rentals, Colombia", "2022 - actualidad", [
+        "Fund&eacute; la empresa y la dirijo medio tiempo.",
         "Miembro de Claude Startups, el programa de Anthropic para fundadores en etapa temprana.",
-        "Ofrezco consultor&iacute;a de IA para pymes colombianas (diagn&oacute;sticos, agentes de WhatsApp, bootcamps de Claude Code).",
+        "Ofrezco consultor&iacute;a de IA y capacitaci&oacute;n pr&aacute;ctica en Claude Code a pymes colombianas.",
     ]),
     ("Consultor de Comercio Internacional", "SM Consulting, Bogot&aacute;, Colombia", "abr. 2020 - dic. 2023 (independiente, en paralelo)", [
         "Gestion&eacute; y facilit&eacute; m&aacute;s de US$70,6 M en ventas de insumos m&eacute;dicos (tapabocas 3M, guantes quir&uacute;rgicos) durante la escasez global de EPP, conectando fabricantes chinos y coreanos con compradores en Colombia, EE.&nbsp;UU. y Catar.",

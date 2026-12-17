@@ -50,42 +50,41 @@ L_SUMMARY, L_SYSTEMS, L_EXPERIENCE = 'SUMMARY', 'SELECTED AI SYSTEMS', 'EXPERIEN
 L_EARLIER, L_EDUCATION, L_SKILLS = 'Earlier experience', 'EDUCATION &amp; CERTIFICATIONS', 'SKILLS'
 
 SUMMARY = (
-    "At Thankz Global Staffing I introduced agentic AI workflows and trained the team on them: a team of 2 "
-    "handles the output of an 8-person SDR org. I design, build and operate production AI agents "
-    "with Claude Code and the Claude API, with human approval or spend caps on anything that changes data "
-    "or spends money. 8+ years of US and LATAM B2B sales.")
+    "I design, build and operate production AI agents with Claude Code and the Claude API, and get teams to "
+    "use them: agentic workflows I introduced let a sales team of 2 handle the output of an 8-person SDR org. "
+    "Human approval or spend caps on anything that changes data or spends money. 8+ years of US and LATAM "
+    "B2B sales.")
 
 SYSTEMS = [
     ("WhatsApp operations agent on a live business system (in production).",
-     "Answers the team from live booking data and drafts changes written only after a person confirms "
+     "Answers a team from live business data and drafts changes written only after a person confirms "
      "(a voice note never counts). 5-minute health check, auto-restart and phone alerts."),
-    ("Sales research and outreach agent (Thankz Global Staffing).",
-     "A Claude Code agent researches each hiring lead, verifies the email in Apollo and drafts outreach in "
+    ("Sales research and outreach agent.",
+     "A Claude Code agent researches each lead, verifies the email in Apollo and drafts outreach in "
      "the house voice. A person reviews and sends every message."),
     ("Excel/VBA-to-Python migration for regulatory filings (project lead).",
-     "Plan Vallejo filings (MinCIT/VUCE) for a manufacturing exporter: I own requirements and prompts, "
-     "a developer builds, and every calculation is reconciled against the old model."),
-    ("Public-procurement intelligence prototype (StarbridgeCO).",
+     "Foreign-trade filings: I own requirements and prompts, a developer builds, and every calculation is "
+     "reconciled against the old model before Python replaces it."),
+    ("Public-procurement intelligence prototype.",
      "Live SECOP II open contracting data (Colombia) with opportunity search, award history per entity and "
      "Claude-written bid/no-bid briefs. Python, FastAPI, Claude API."),
 ]
 
 ALSO_BUILT = ("<b>Also built:</b> a 14-agent operations team; multi-agent video "
               "production with automated QA; a cost-capped media pipeline (6 clips and ~$13 of API spend a "
-              "day); a scheduled research agent; a bilingual voice agent.")
+              "day); a scheduled research agent; a bilingual voice agent. I have also built with other people "
+              "in their own Claude setups, which stay private.")
 
 JOBS = [
     ("Head of Sales", "Thankz Global Staffing, Los Angeles (Remote from LATAM)", "Mar 2021 - Present", [
-        "Introduced agentic AI workflows into SDR operations and trained the team on them, so a 2-person team handled the output of a traditional 8-person SDR org.",
-        "Built the sales research and outreach agent above; a person reviews and sends every message.",
+        "Built and led an 8-person SDR team.",
         "Generated $760K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion to talent from 14 countries.",
-        "Built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
+        "Deployed the sales stack (Apollo, Reply.io, HubSpot, Tracker RMS, ZoomInfo, Waalaxy) and built LinkedIn into the company's #1 new-business channel through organic content and outbound.",
     ]),
-    ("Founder &amp; AI Builder (Part-Time)", "77Rentals (short-term rentals in Cartagena, Santa Marta and Bogot&aacute;)", "2022 - Present", [
-        "Designed, built and operate the company's AI agents: a production WhatsApp operations agent and 14 specialist agents that audit sales channels and pricing, draft guest replies and monitor every scheduled job.",
-        "Built 77rentals.com (React, TypeScript, Tailwind, Supabase) with live availability and prices from the Stays API, e-signed lease contracts and a pricing engine with a dry-run mode, plus the partners' internal Ops app: payments per stay, unit calendar, cleaning coordination with automatic reminders, and a text or voice chat with the WhatsApp agent.",
+    ("Founder &amp; AI Builder (Part-Time)", "77Rentals, Colombia", "2022 - Present", [
+        "Founded the company and run it part-time.",
         "Member of Claude Startups, Anthropic's program for early-stage founders.",
-        "Offer AI consulting to Colombian SMBs (diagnostic sprints, WhatsApp agents in 30 days, Claude Code bootcamps).",
+        "Offer AI consulting and hands-on Claude Code training to small and mid-size businesses in Colombia.",
     ]),
     ("Global Trade Consultant", "SM Consulting, Bogot&aacute;, Colombia", "Apr 2020 - Dec 2023 (freelance, concurrent)", [
         "Brokered and facilitated $70.6M+ in medical supply sales (3M masks, surgical gloves) during the global PPE shortage, connecting Chinese and Korean manufacturers with buyers in Colombia, the US and Qatar.",
