@@ -29,7 +29,7 @@ function WithLimits({ text }: { text: string }) {
 }
 
 /* Collapsed by default: the capabilities and their counts. Opening it lists every
-   agent by what it does, with its real name small underneath as proof. */
+   agent by what it does. Real identifiers stay out: they name companies. */
 export function Roster() {
   const { t } = useLang()
   const [open, setOpen] = useState(false)
@@ -88,12 +88,11 @@ export function Roster() {
           {open && (
             <SpotlightGrid className="mt-[22px] grid animate-swap grid-cols-[repeat(auto-fill,minmax(min(100%,290px),1fr))] gap-px overflow-hidden rounded-lg border border-line bg-line">
               {shown.map((a) => (
-                <li key={a.name} className="flex flex-col gap-1.5 bg-surface px-[18px] pt-4 pb-[18px]">
+                <li key={a.role.en} className="flex flex-col gap-1.5 bg-surface px-[18px] pt-4 pb-[18px]">
                   <strong className="leading-snug font-semibold">{t(a.role)}</strong>
                   <p className="text-[0.94rem] leading-[1.42] text-ink-soft">
                     <WithLimits text={t(a.text)} />
                   </p>
-                  <code className="mt-auto pt-1.5 font-mono text-[0.78rem] [overflow-wrap:anywhere] text-agent">{a.name}</code>
                 </li>
               ))}
             </SpotlightGrid>

@@ -309,8 +309,8 @@ export const chapters: Chapter[] = [
     "paras": [
       {
         "text": {
-          "en": "As Head of Sales at Thankz, I grew the customer base 200%, generating $760K+ in placement revenue through 30+ specialized AI and finance placements. I built an 8-person SDR team, then introduced agentic AI workflows that let a lean 2-person team do the work of 8. Along the way, I expanded our talent pool to 14 countries.",
-          "es": "Como Head of Sales en Thankz, aumenté la base de clientes en un 200%, generando más de US$760K en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé un equipo de 8 SDRs, y luego introduje flujos de trabajo con IA agéntica que permitieron que un equipo ágil de 2 personas hiciera el trabajo de 8. En el camino, amplié nuestra base de talento a 14 países."
+          "en": "As Head of Sales at Thankz, I grew the customer base 200%, generating $760K+ in placement revenue through 30+ specialized AI and finance placements. I built and led an 8-person SDR team. Along the way, I expanded our talent pool to 14 countries.",
+          "es": "Como Head of Sales en Thankz, aumenté la base de clientes en un 200%, generando más de US$760K en ingresos por colocaciones mediante más de 30 colocaciones especializadas en IA y finanzas. Formé y lideré un equipo de 8 SDRs. En el camino, amplié nuestra base de talento a 14 países."
         }
       }
     ]
@@ -327,8 +327,8 @@ export const chapters: Chapter[] = [
     "paras": [
       {
         "text": {
-          "en": "I work at Thankz during the week, and 77Rentals is where I build. It runs on AI agents I wrote: a WhatsApp agent that answers my partners from live booking data and only changes a reservation when one of us confirms, and 14 specialized Claude Code agents that watch our channels, prices, guest experience and every automation. On the side I tinker with Raspberry Pis: an autonomous video-clip pipeline, a team of agents that makes animated explainer videos, and a talking portrait that answers guests in its own voice. 77Rentals is part of Claude Startups, Anthropic's program for early-stage founders.",
-          "es": "Trabajo en Thankz entre semana, y 77Rentals es donde construyo. Funciona con agentes de IA que escribí: un agente de WhatsApp que les responde a mis socios con datos de reservas en tiempo real y solo cambia una reserva cuando uno de nosotros confirma, y 14 agentes especializados de Claude Code que vigilan nuestros canales, precios, la experiencia del huésped y cada automatización. Aparte, experimento con Raspberry Pi: un pipeline autónomo de clips de video, un equipo de agentes que produce videos animados explicativos y un retrato parlante que les responde a los huéspedes con su propia voz. 77Rentals hace parte de Claude Startups, el programa de Anthropic para fundadores en etapa temprana."
+          "en": "I work at Thankz during the week, and 77Rentals is the company I founded on the side. The rest of my time goes into building AI agents with Claude Code, on my own projects and with other people in their own Claude setups. I also tinker with Raspberry Pis: an autonomous video-clip pipeline, a team of agents that makes animated explainer videos, and a talking portrait that answers in its own voice. 77Rentals is part of Claude Startups, Anthropic's program for early-stage founders.",
+          "es": "Trabajo en Thankz entre semana, y 77Rentals es la empresa que fundé en paralelo. El resto de mi tiempo lo dedico a construir agentes de IA con Claude Code, en proyectos propios y con otras personas en sus propios entornos de Claude. También experimento con Raspberry Pi: un pipeline autónomo de clips de video, un equipo de agentes que produce videos animados explicativos y un retrato parlante que responde con su propia voz. 77Rentals hace parte de Claude Startups, el programa de Anthropic para fundadores en etapa temprana."
         }
       }
     ],

@@ -1,71 +1,65 @@
 import type { Agent } from './types'
 
-// `role` is what the agent does in plain words; `name` is its real identifier.
+// `role` is what the agent does in plain words. Never name a company, client or platform.
 // [[double brackets]] mark the limit an agent works under; the roster renders them in red.
 export const agents: Agent[] = [
   {
     "capability": "platforms",
-    "name": "airbnb-host-manager",
     "role": {
       "en": "Listing and review audit",
       "es": "Auditoría de anuncios y reseñas"
     },
     "text": {
-      "en": "Audits live Airbnb listings, sync and reviews.",
-      "es": "Audita anuncios de Airbnb, sincronización y reseñas."
+      "en": "Audits live listings, sync and reviews.",
+      "es": "Audita anuncios publicados, sincronización y reseñas."
     }
   },
   {
     "capability": "platforms",
-    "name": "booking-extranet-manager",
     "role": {
       "en": "Rate plan and policy audit",
       "es": "Auditoría de tarifas y políticas"
     },
     "text": {
-      "en": "Rate plans, deals, Genius and policies on Booking.com.",
-      "es": "Planes de tarifa, promociones, Genius y políticas en Booking.com."
+      "en": "Rate plans, deals, loyalty offers and policies.",
+      "es": "Planes de tarifa, promociones, beneficios de fidelidad y políticas."
     }
   },
   {
     "capability": "platforms",
-    "name": "despegar-extranet-manager",
     "role": {
       "en": "Campaign and cross-channel price audit",
       "es": "Auditoría de campañas y precios entre canales"
     },
     "text": {
-      "en": "Despegar campaigns, cross-channel prices and content score.",
-      "es": "Campañas en Despegar, precios entre canales y puntaje de contenido."
+      "en": "Campaigns, cross-channel prices and content score.",
+      "es": "Campañas, precios entre canales y puntaje de contenido."
     }
   },
   {
     "capability": "platforms",
-    "name": "stays-ops-manager",
     "role": {
-      "en": "Channel manager health check",
-      "es": "Revisión de salud del channel manager"
+      "en": "Channel sync health check",
+      "es": "Revisión de la sincronización de canales"
     },
     "text": {
-      "en": "Channel manager and booking system health, markups and overbookings.",
-      "es": "Salud del channel manager y del sistema de reservas, markups y sobreventas."
+      "en": "Health of the core system and its channels, markups and overselling.",
+      "es": "Salud del sistema central y sus canales, markups y sobreventas."
     }
   },
   {
     "capability": "platforms",
-    "name": "channels-growth-manager",
     "role": {
       "en": "New channel setup",
       "es": "Apertura de canales nuevos"
     },
     "text": {
-      "en": "Opens new channels: Expedia, Vrbo, Google.",
-      "es": "Abre canales nuevos: Expedia, Vrbo, Google."
+      "en": "Opens new sales channels.",
+      "es": "Abre canales de venta nuevos."
     }
   },
   {
     "capability": "pricing",
-    "name": "revenue-manager",
     "role": {
       "en": "Revenue management",
       "es": "Gestión de ingresos"
@@ -77,19 +71,17 @@ export const agents: Agent[] = [
   },
   {
     "capability": "pricing",
-    "name": "guest-price-tester",
     "role": {
       "en": "Customer-side price check",
       "es": "Revisión de precios desde el lado del cliente"
     },
     "text": {
-      "en": "Mystery customer that records the prices shown. [[Never books.]]",
-      "es": "Cliente incógnito que registra los precios que ve. [[Nunca reserva.]]"
+      "en": "Mystery customer that records the prices shown. [[Never completes an order.]]",
+      "es": "Cliente incógnito que registra los precios que ve. [[Nunca completa una compra.]]"
     }
   },
   {
     "capability": "comms",
-    "name": "guest-experience-manager",
     "role": {
       "en": "Review reading and reply drafts",
       "es": "Lectura de reseñas y borradores de respuesta"
@@ -101,7 +93,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "ops",
-    "name": "ops-project-manager",
     "role": {
       "en": "Shared tracker and follow-up",
       "es": "Tablero único y seguimiento"
@@ -113,7 +104,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "comms",
-    "name": "social-media-manager",
     "role": {
       "en": "Content planning and post staging",
       "es": "Planeación de contenido y posts para aprobación"
@@ -125,43 +115,39 @@ export const agents: Agent[] = [
   },
   {
     "capability": "content",
-    "name": "airbnb-seo-optimizer",
     "role": {
       "en": "Listing optimizer engine",
       "es": "Motor del optimizador de anuncios"
     },
     "text": {
-      "en": "Engine behind the free listing optimizer on 77rentals.com.",
-      "es": "Motor del optimizador gratuito de anuncios en 77rentals.com."
+      "en": "Engine behind a free public listing optimizer.",
+      "es": "Motor de un optimizador de anuncios gratuito y público."
     }
   },
   {
     "capability": "content",
-    "name": "travel-blog-copywriter",
     "role": {
       "en": "Bilingual blog writing",
       "es": "Redacción bilingüe de blog"
     },
     "text": {
-      "en": "Bilingual travel posts from a research brief.",
-      "es": "Posts de viaje bilingües a partir de un brief."
+      "en": "Bilingual posts from a research brief.",
+      "es": "Posts bilingües a partir de un brief."
     }
   },
   {
     "capability": "content",
-    "name": "ai-consulting-writer",
     "role": {
       "en": "Bilingual consulting blog writing",
       "es": "Redacción bilingüe del blog de consultoría"
     },
     "text": {
-      "en": "Bilingual posts for the AI consulting blog.",
-      "es": "Posts bilingües para el blog de consultoría en IA."
+      "en": "Bilingual posts for an AI consulting blog.",
+      "es": "Posts bilingües para un blog de consultoría en IA."
     }
   },
   {
     "capability": "ops",
-    "name": "automation-watchdog",
     "role": {
       "en": "Automation monitoring",
       "es": "Monitoreo de automatizaciones"
@@ -173,7 +159,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-story-editor",
     "role": {
       "en": "Script writing",
       "es": "Escritura de guion"
@@ -185,7 +170,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-hook-tester",
     "role": {
       "en": "Hook testing",
       "es": "Prueba de ganchos"
@@ -197,7 +181,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-voice-director",
     "role": {
       "en": "Narration casting and QA",
       "es": "Elección y revisión de la narración"
@@ -209,7 +192,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-frame-checker",
     "role": {
       "en": "Frame-by-frame QA",
       "es": "QA frame por frame"
@@ -221,7 +203,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-runner",
     "role": {
       "en": "Render and upload",
       "es": "Render y subida"
@@ -233,7 +214,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "media",
-    "name": "fruts-watch-checker",
     "role": {
       "en": "Final watch-through QA",
       "es": "QA del video terminado"
@@ -245,7 +225,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "infra",
-    "name": "fruts-pi-health",
     "role": {
       "en": "Device health check",
       "es": "Revisión de salud del equipo"
@@ -257,7 +236,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "infra",
-    "name": "fruts-pi-fix",
     "role": {
       "en": "Stuck job cleanup",
       "es": "Limpieza de trabajos trabados"
@@ -269,31 +247,28 @@ export const agents: Agent[] = [
   },
   {
     "capability": "infra",
-    "name": "fruts-analytics",
     "role": {
       "en": "Weekly analytics report",
       "es": "Reporte semanal de analítica"
     },
     "text": {
-      "en": "Weekly [[read-only]] TikTok Studio report with suggested rule changes.",
-      "es": "Reporte semanal de [[solo lectura]] de TikTok Studio con ajustes sugeridos."
+      "en": "Weekly [[read-only]] video analytics report with suggested rule changes.",
+      "es": "Reporte semanal de [[solo lectura]] de analítica de video con ajustes sugeridos."
     }
   },
   {
     "capability": "sales",
-    "name": "thankz-outreach-writer",
     "role": {
       "en": "Lead research and outreach drafts",
       "es": "Investigación de leads y borradores de prospección"
     },
     "text": {
-      "en": "Researches a hiring lead, verifies the email in Apollo and drafts outreach in the house voice. [[A person reviews and sends.]]",
-      "es": "Investiga un lead, verifica el correo en Apollo y redacta el mensaje con la voz de la casa. [[Una persona revisa y envía.]]"
+      "en": "Researches a lead, verifies the email in Apollo and drafts outreach in the house voice. [[A person reviews and sends.]]",
+      "es": "Investiga un lead, verifica el correo en Apollo y redacta el mensaje con la voz de la empresa. [[Una persona revisa y envía.]]"
     }
   },
   {
     "capability": "skills",
-    "name": "estilo-cuento",
     "role": {
       "en": "Storybook video style",
       "es": "Estilo de video tipo cuento"
@@ -305,7 +280,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "skills",
-    "name": "mi-estilo",
     "role": {
       "en": "Guided video style setup",
       "es": "Creación guiada de un estilo de video"
@@ -317,7 +291,6 @@ export const agents: Agent[] = [
   },
   {
     "capability": "skills",
-    "name": "voz-cuentacuentos",
     "role": {
       "en": "Narrator voice",
       "es": "Voz de narrador"

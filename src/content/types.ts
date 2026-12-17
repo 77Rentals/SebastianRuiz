@@ -23,8 +23,6 @@ export type System = {
   tab: Pair
   name: Pair
   status: Pair
-  /** One small line naming where it is deployed, when that is a company of his. */
-  deployedAt?: Pair
   facts: { what: Pair; where: Pair; safeguard: Pair }
   steps: Step[]
   stack: Pair[]
@@ -34,8 +32,6 @@ export type Capability = 'platforms' | 'pricing' | 'comms' | 'content' | 'ops' |
 
 export type Agent = {
   capability: Capability
-  /** The real identifier, shown small as proof. */
-  name: string
   /** What it does, in plain words: the main label. */
   role: Pair
   text: Pair

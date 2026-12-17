@@ -2,12 +2,8 @@ import type { Pair, System } from './types'
 
 /* The systems board. `core` systems are the transferable ones a recruiter should
    see first; the rest sit under "More builds". Prose stays in plain words
-   (technical names belong in `stack`). Facts come from the CV: reframe, never invent. */
-
-const deployed77: Pair = {
-  en: 'Deployed at: 77Rentals, my short-term-rental company in 3 cities',
-  es: 'Implementado en: 77Rentals, mi empresa de rentas cortas en 3 ciudades',
-}
+   (technical names belong in `stack`). Facts come from the CV: reframe, never invent.
+   Never name the company, client or platform a system was built for. */
 
 const same = (s: string): Pair => ({ en: s, es: s })
 
@@ -21,15 +17,14 @@ export const systems: System[] = [
       es: 'Agente de operaciones por WhatsApp sobre un sistema de negocio en tiempo real',
     },
     status: { en: 'In production', es: 'En producción' },
-    deployedAt: deployed77,
     facts: {
       what: {
-        en: 'Answers the team in WhatsApp from live booking and payment data. It reads images, PDFs and voice notes, and drafts changes to records.',
-        es: 'Responde al equipo en WhatsApp con datos de reservas y pagos en tiempo real. Lee imágenes, PDF y notas de voz, y prepara borradores de cambios en los registros.',
+        en: 'Answers a team in WhatsApp from live business data. It reads images, PDFs and voice notes, and drafts changes to records.',
+        es: 'Responde a un equipo en WhatsApp con datos del negocio en tiempo real. Lee imágenes, PDF y notas de voz, y prepara borradores de cambios en los registros.',
       },
       where: {
-        en: 'On a cloud VM, connected to the booking system (Stays). It monitors itself: a check every 5 minutes restarts it when the WhatsApp link drops and sends a phone alert with a Claude-written diagnosis.',
-        es: 'En una VM en la nube, conectado al sistema de reservas (Stays). Se monitorea solo: una revisión cada 5 minutos lo reinicia si se cae la conexión con WhatsApp y manda una alerta al celular con un diagnóstico escrito por Claude.',
+        en: 'On a cloud VM, connected to the core business system. It monitors itself: a check every 5 minutes restarts it when the WhatsApp link drops and sends a phone alert with a Claude-written diagnosis.',
+        es: 'En una VM en la nube, conectado al sistema central del negocio. Se monitorea solo: una revisión cada 5 minutos lo reinicia si se cae la conexión con WhatsApp y manda una alerta al celular con un diagnóstico escrito por Claude.',
       },
       safeguard: {
         en: 'Nothing is written until a person confirms. A voice note never counts as a confirmation.',
@@ -41,12 +36,12 @@ export const systems: System[] = [
         lane: 'people',
         kind: 'step',
         title: { en: 'A teammate asks in the WhatsApp group', es: 'Alguien del equipo pregunta en el grupo de WhatsApp' },
-        more: { en: 'Bookings, availability, prices or balances', es: 'Reservas, disponibilidad, precios o saldos' },
+        more: { en: 'Records, availability, prices or balances', es: 'Registros, disponibilidad, precios o saldos' },
       },
       {
         lane: 'data',
         kind: 'step',
-        title: { en: 'Live data is read from the booking system', es: 'Se leen los datos en tiempo real del sistema de reservas' },
+        title: { en: 'Live data is read from the business system', es: 'Se leen los datos en tiempo real del sistema del negocio' },
       },
       {
         lane: 'agent',
@@ -57,7 +52,7 @@ export const systems: System[] = [
       {
         lane: 'agent',
         kind: 'step',
-        title: { en: 'It drafts a booking or payment change', es: 'Prepara el borrador de un cambio de reserva o de pago' },
+        title: { en: 'It drafts a change to a record or payment', es: 'Prepara el borrador de un cambio en un registro o un pago' },
         more: { en: 'Nothing is written yet', es: 'Todavía no se escribe nada' },
       },
       {
@@ -88,15 +83,15 @@ export const systems: System[] = [
     group: 'core',
     tab: { en: 'Sales research and outreach agent', es: 'Agente de investigación y prospección comercial' },
     name: { en: 'Sales research and outreach agent', es: 'Agente de investigación y prospección comercial' },
-    status: { en: 'Thankz Global Staffing', es: 'Thankz Global Staffing' },
+    status: { en: 'Human in the loop', es: 'Con revisión humana' },
     facts: {
       what: {
-        en: 'Researches each hiring lead, verifies the email in Apollo and drafts outreach in the house voice.',
+        en: 'Researches each lead, verifies the email in Apollo and drafts outreach in the house voice.',
         es: 'Investiga cada lead, verifica el correo en Apollo y redacta el mensaje de prospección con la voz de la empresa.',
       },
       where: {
-        en: 'In Claude Code, inside the sales work I lead at Thankz Global Staffing.',
-        es: 'En Claude Code, dentro del trabajo comercial que lidero en Thankz Global Staffing.',
+        en: 'In Claude Code, with Apollo for the contact data.',
+        es: 'En Claude Code, con Apollo para los datos de contacto.',
       },
       safeguard: {
         en: 'A person reviews and sends every message.',
@@ -107,7 +102,7 @@ export const systems: System[] = [
       {
         lane: 'agent',
         kind: 'step',
-        title: { en: 'The agent researches a hiring lead', es: 'El agente investiga un lead' },
+        title: { en: 'The agent researches a lead', es: 'El agente investiga un lead' },
       },
       {
         lane: 'data',
@@ -140,8 +135,8 @@ export const systems: System[] = [
     status: { en: 'Project lead', es: 'Líder del proyecto' },
     facts: {
       what: {
-        en: "Replaces an Excel/VBA model with Python for a manufacturing exporter's filings under Colombia's Plan Vallejo raw-material replenishment program (MinCIT/VUCE).",
-        es: 'Reemplaza un modelo en Excel/VBA por Python para los trámites de una empresa manufacturera exportadora en el programa de reposición de materias primas del Plan Vallejo (MinCIT/VUCE).',
+        en: 'Replaces a legacy Excel/VBA model with Python for foreign-trade regulatory filings.',
+        es: 'Reemplaza un modelo heredado en Excel/VBA por Python para trámites regulatorios de comercio exterior.',
       },
       where: {
         en: 'A project I lead: I own the requirements and the prompts, and a developer writes the code.',
@@ -192,19 +187,18 @@ export const systems: System[] = [
     tab: { en: '14-agent operations team', es: 'Equipo de operaciones de 14 agentes' },
     name: { en: '14-agent operations team', es: 'Equipo de operaciones de 14 agentes' },
     status: { en: '14 specialized agents', es: '14 agentes especializados' },
-    deployedAt: deployed77,
     facts: {
       what: {
-        en: "Specialized agents audit third-party platforms (Airbnb, Booking.com, Despegar) and the core booking system, test prices from the customer's side, draft customer replies, keep one ops tracker and check that every scheduled job is running.",
-        es: 'Agentes especializados auditan plataformas de terceros (Airbnb, Booking.com, Despegar) y el sistema central de reservas, prueban precios desde el lado del cliente, redactan respuestas a clientes, llevan un tablero único de operaciones y comprueban que cada tarea programada se está ejecutando.',
+        en: "Specialized agents audit third-party platforms and the core business system, test prices from the customer's side, draft customer replies, keep one ops tracker and check that every scheduled job is running.",
+        es: 'Agentes especializados auditan plataformas de terceros y el sistema central del negocio, prueban precios desde el lado del cliente, redactan respuestas a clientes, llevan un tablero único de operaciones y comprueban que cada tarea programada se está ejecutando.',
       },
       where: {
         en: "In Claude Code, working through the browser and the platforms' APIs.",
         es: 'En Claude Code, trabajando desde el navegador y con las API de las plataformas.',
       },
       safeguard: {
-        en: 'The price tester never books, and no agent sends a reply or a post. A person approves what goes out.',
-        es: 'El probador de precios nunca reserva, y ningún agente envía una respuesta ni un post. Una persona aprueba lo que sale.',
+        en: 'The price tester never completes an order, and no agent sends a reply or a post. A person approves what goes out.',
+        es: 'El probador de precios nunca completa una compra, y ningún agente envía una respuesta ni un post. Una persona aprueba lo que sale.',
       },
     },
     steps: [
@@ -222,7 +216,7 @@ export const systems: System[] = [
         lane: 'agent',
         kind: 'limit',
         title: { en: 'The price tester records what a customer is shown', es: 'El probador de precios registra lo que ve un cliente' },
-        more: { en: 'It never books', es: 'Nunca reserva' },
+        more: { en: 'It never completes an order', es: 'Nunca completa una compra' },
       },
       {
         lane: 'agent',
@@ -233,7 +227,7 @@ export const systems: System[] = [
       {
         lane: 'people',
         kind: 'gate',
-        title: { en: 'Findings come back ranked by booking impact', es: 'Los hallazgos llegan ordenados por impacto en reservas' },
+        title: { en: 'Findings come back ranked by impact', es: 'Los hallazgos llegan ordenados por impacto' },
         more: { en: 'A person approves what goes out', es: 'Una persona aprueba lo que sale' },
         approve: { en: 'Review and approve', es: 'Revisar y aprobar' },
       },
@@ -247,12 +241,11 @@ export const systems: System[] = [
     stack: [
       { en: 'Claude Code subagents', es: 'Subagentes de Claude Code' },
       same('Claude in Chrome'),
-      { en: 'Stays API', es: 'API de Stays' },
-      same('PriceLabs'),
+      { en: 'Third-party APIs', es: 'API de terceros' },
     ],
   },
   {
-    id: 'starbridge',
+    id: 'procurement',
     group: 'more',
     tab: { en: 'Public-procurement intelligence', es: 'Inteligencia de contratación pública' },
     name: { en: 'Public-procurement intelligence (prototype)', es: 'Inteligencia de contratación pública (prototipo)' },
@@ -263,8 +256,8 @@ export const systems: System[] = [
         es: 'Datos abiertos de SECOP II en tiempo real con búsqueda de oportunidades, historial de adjudicaciones por entidad y resúmenes escritos por Claude para decidir si licitar, para empresas que le venden al gobierno, educación y salud en Colombia.',
       },
       where: {
-        en: 'A working prototype called StarbridgeCO, not a production system.',
-        es: 'Un prototipo funcional llamado StarbridgeCO, no un sistema en producción.',
+        en: 'A working prototype, not a production system.',
+        es: 'Un prototipo funcional, no un sistema en producción.',
       },
       safeguard: {
         en: 'It writes the brief. The company decides whether to bid.',
@@ -371,8 +364,8 @@ export const systems: System[] = [
     status: { en: 'Raspberry Pi 4', es: 'Raspberry Pi 4' },
     facts: {
       what: {
-        en: 'A talking portrait (Retrato Mágico): a guest asks a question out loud and a Claude character answers in its own voice, in English or Spanish, searching the web when it needs to.',
-        es: 'Un retrato parlante (Retrato Mágico): el huésped pregunta en voz alta y un personaje hecho con Claude responde con su propia voz, en español o inglés, y busca en la web cuando lo necesita.',
+        en: 'A talking portrait: a visitor asks a question out loud and a Claude character answers in its own voice, in English or Spanish, searching the web when it needs to.',
+        es: 'Un retrato parlante: el visitante pregunta en voz alta y un personaje hecho con Claude responde con su propia voz, en español o inglés, y busca en la web cuando lo necesita.',
       },
       where: {
         en: 'On a Raspberry Pi 4 set up as a kiosk, with a motion sensor that triggers its greetings.',
@@ -384,7 +377,7 @@ export const systems: System[] = [
       {
         lane: 'people',
         kind: 'step',
-        title: { en: 'A guest presses a button and asks out loud', es: 'El huésped oprime un botón y pregunta en voz alta' },
+        title: { en: 'A visitor presses a button and asks out loud', es: 'El visitante oprime un botón y pregunta en voz alta' },
       },
       {
         lane: 'data',
@@ -405,7 +398,7 @@ export const systems: System[] = [
       {
         lane: 'agent',
         kind: 'limit',
-        title: { en: 'Guest audio is never stored', es: 'El audio del huésped nunca se guarda' },
+        title: { en: 'Visitor audio is never stored', es: 'El audio del visitante nunca se guarda' },
       },
     ],
     stack: [

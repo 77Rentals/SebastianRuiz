@@ -85,8 +85,8 @@ export const hero = {
     es: 'Construyo agentes de IA y logro que los equipos los usen.',
   },
   sub: {
-    en: 'At Thankz Global Staffing, agentic workflows let a team of 2 handle the output of an 8-person SDR org. In my own company, a WhatsApp agent answers from live booking data and changes nothing until a person confirms. Built with Claude Code and the Claude API.',
-    es: 'En Thankz Global Staffing, los flujos de IA agéntica permiten que un equipo de 2 personas maneje la producción de un equipo de 8 SDRs. En mi propia empresa, un agente de WhatsApp responde con datos de reservas en tiempo real y no cambia nada hasta que una persona confirma. Hecho con Claude Code y la API de Claude.',
+    en: 'The agentic workflows I introduced let a sales team of 2 handle the output of an 8-person SDR org. Another agent answers a team on WhatsApp from live business data and changes nothing until a person confirms. Built with Claude Code and the Claude API.',
+    es: 'Los flujos de IA agéntica que introduje permiten que un equipo comercial de 2 personas maneje la producción de uno de 8 SDRs. Otro agente le responde a un equipo por WhatsApp con datos del negocio en tiempo real y no cambia nada hasta que una persona confirma. Hecho con Claude Code y la API de Claude.',
   },
   contact: { en: 'Contact me', es: 'Contáctame' },
   portraitAlt: { en: 'Portrait of Sebastian Ruiz', es: 'Retrato de Sebastian Ruiz' },
@@ -108,7 +108,7 @@ export const pipeline = {
   },
   sources: [
     { id: 's0', label: { en: 'Team chat (WhatsApp)', es: 'Chat del equipo (WhatsApp)' } },
-    { id: 's1', label: { en: 'Live business system (booking API)', es: 'Sistema del negocio en tiempo real (API de reservas)' } },
+    { id: 's1', label: { en: 'Live business system (API)', es: 'Sistema del negocio en tiempo real (API)' } },
     { id: 's2', label: { en: 'Third-party platforms', es: 'Plataformas de terceros' } },
     { id: 's3', label: { en: 'CRM and lead data (Apollo)', es: 'CRM y datos de leads (Apollo)' } },
   ],
@@ -145,13 +145,13 @@ export const results = {
     es: 'Un equipo de 2 con la producción de un equipo de 8 SDRs.',
   },
   teamNote: {
-    en: 'At Thankz Global Staffing I brought agentic AI workflows into SDR operations and trained the team on them.',
-    es: 'En Thankz Global Staffing introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos.',
+    en: 'I brought agentic AI workflows into SDR operations and trained the team on them.',
+    es: 'Introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos.',
   },
   figures: [
     {
       figure: { en: '$760K+', es: 'US$760K+' },
-      text: { en: 'Placement revenue generated at Thankz Global Staffing', es: 'Ingresos por colocación generados en Thankz Global Staffing' },
+      text: { en: 'Placement revenue generated as Head of Sales', es: 'Ingresos por colocación generados como Head of Sales' },
     },
     {
       figure: { en: '200%', es: '200%' },
@@ -184,8 +184,8 @@ export const story = {
 export const board = {
   title: { en: 'Systems I built', es: 'Sistemas que construí' },
   lead: {
-    en: 'Each one shows a complete run: who acts at each step, and where a person has to approve. Yellow steps wait for a person. Red steps are fixed limits.',
-    es: 'Cada uno muestra una ejecución completa: quién actúa en cada paso y dónde tiene que aprobar una persona. Los pasos amarillos esperan a una persona. Los rojos son límites fijos.',
+    en: 'A selection of my work. I have also built with other people in their own Claude setups, so names and details stay private. Each one shows a complete run: who acts at each step, and where a person has to approve. Yellow steps wait for a person. Red steps are fixed limits.',
+    es: 'Una selección de mi trabajo. También he construido con otras personas en sus propios entornos de Claude, así que los nombres y detalles quedan en privado. Cada uno muestra una ejecución completa: quién actúa en cada paso y dónde tiene que aprobar una persona. Los pasos amarillos esperan a una persona. Los rojos son límites fijos.',
   },
   tabs: { en: 'Systems', es: 'Sistemas' },
   more: { en: 'More builds', es: 'Más proyectos' },
@@ -307,12 +307,12 @@ export const journey = {
       es: 'Salí de Bogotá hacia la Universidad de Tampa en 2015, trabajé en Shanghái y en una misión a Silicon Valley, y volví a Colombia en 2020.',
     },
     {
-      en: 'Since 2021 I have led sales at Thankz Global Staffing, where I brought agentic AI workflows into the team and trained people to use them.',
-      es: 'Desde 2021 lidero ventas en Thankz Global Staffing, donde introduje flujos de IA agéntica en el equipo y capacité a la gente para usarlos.',
+      en: 'Since 2021 I have led sales at Thankz Global Staffing, working remotely, and in 2022 I founded 77Rentals.',
+      es: 'Desde 2021 lidero ventas en Thankz Global Staffing, de forma remota, y en 2022 fundé 77Rentals.',
     },
     {
-      en: 'Today I build production AI agents with Claude Code and the Claude API, and my own company, 77Rentals, runs on them.',
-      es: 'Hoy construyo agentes de IA en producción con Claude Code y la API de Claude, y mi propia empresa, 77Rentals, funciona con ellos.',
+      en: 'Today I build production AI agents with Claude Code and the Claude API, and get teams to use them.',
+      es: 'Hoy construyo agentes de IA en producción con Claude Code y la API de Claude, y logro que los equipos los usen.',
     },
   ],
   route: [
@@ -330,7 +330,7 @@ export const journey = {
       en: "Hi! I'm Sebastian, from Colombia. I build AI agents and put them to work inside real businesses. I lead sales as Head of Sales at Thankz Global Staffing, and I run my own venture, ",
       es: '¡Hola! Soy Sebastian, de Colombia. Construyo agentes de IA y los pongo a trabajar dentro de negocios reales. Lidero ventas como Head of Sales en Thankz Global Staffing, y opero mi propio emprendimiento, ',
     },
-    after: { en: ', on agents I wrote with Claude Code.', es: ', con agentes que escribí en Claude Code.' },
+    after: { en: '.', es: '.' },
   },
   aboutCaption: {
     en: 'I travel Colombia and the world with my loyal companion, Cosmo.',

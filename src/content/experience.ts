@@ -17,12 +17,8 @@ export const jobs: Job[] = [
     },
     "points": [
       {
-        "en": "Introduced agentic AI workflows into SDR operations and trained the team on them, so a 2-person team handled the output of a traditional 8-person SDR org.",
-        "es": "Introduje flujos de IA agéntica en la operación de SDRs y capacité al equipo para usarlos, de modo que un equipo de 2 personas manejando la producción de un equipo tradicional de 8 SDRs."
-      },
-      {
-        "en": "Built a Claude Code agent that researches each hiring lead, verifies the email in Apollo and drafts outreach in the house voice. A person reviews and sends every message.",
-        "es": "Construí un agente de Claude Code que investiga cada lead, verifica el correo en Apollo y redacta el mensaje de prospección con la voz de la empresa. Una persona revisa y envía cada mensaje."
+        "en": "Built and led an 8-person SDR team.",
+        "es": "Formé y lideré un equipo de 8 SDRs."
       },
       {
         "en": "Generated $760K+ in placement revenue and grew the customer base 200% through 30+ specialized AI and finance talent placements; led expansion to talent from 14 countries.",
@@ -50,24 +46,16 @@ export const jobs: Job[] = [
     },
     "points": [
       {
-        "en": "Operate a short-term rental business in Cartagena, Santa Marta and Bogotá with AI agents I wrote: the WhatsApp operations agent in production and 14 specialized Claude Code agents that audit channels and pricing, draft guest replies and content, and monitor every automation.",
-        "es": "Opero un negocio de rentas cortas en Cartagena, Santa Marta y Bogotá con agentes de IA escritos por mí: el agente de operaciones por WhatsApp en producción y 14 agentes especializados de Claude Code que auditan canales y precios, redactan respuestas a huéspedes y contenido, y monitorean cada automatización."
-      },
-      {
-        "en": "Built 77rentals.com (React, TypeScript, Tailwind, Supabase): live availability and prices from the Stays API, lease contracts with e-signature, a bilingual AI course and blog, and a pricing engine with a test mode that previews changes.",
-        "es": "Construí 77rentals.com (React, TypeScript, Tailwind, Supabase): disponibilidad y precios en tiempo real desde la API de Stays, contratos de arrendamiento con firma electrónica, un curso y un blog de IA bilingües, y un motor de precios con un modo de prueba que muestra los cambios antes de aplicarlos."
-      },
-      {
-        "en": "Built the partners' internal Ops app: payments per stay, a unit calendar, cleaning coordination with automatic reminders to the cleaner, and a chat with the WhatsApp agent by text or voice.",
-        "es": "Construí la app interna de Ops de los socios: pagos por estadía, calendario por unidad, coordinación de aseo con recordatorios automáticos a la aseadora y un chat con el agente de WhatsApp por texto o voz."
+        "en": "Founded the company and run it part-time.",
+        "es": "Fundé la empresa y la dirijo medio tiempo."
       },
       {
         "en": "Member of Claude Startups, Anthropic's program for early-stage founders.",
         "es": "Miembro de Claude Startups, el programa de Anthropic para fundadores en etapa temprana."
       },
       {
-        "en": "Offer AI consulting to Colombian SMBs (diagnostic sprints, WhatsApp agents in 30 days, Claude Code bootcamps) and coach Airbnb hosts through a course and the GuestPass guest-guide product.",
-        "es": "Ofrezco consultoría de IA para pymes colombianas (sprints de diagnóstico, agentes de WhatsApp en 30 días, bootcamps de Claude Code) y asesoro a anfitriones de Airbnb con un curso y el producto de guías para huéspedes GuestPass."
+        "en": "Offer AI consulting and hands-on Claude Code training to small and mid-size businesses in Colombia.",
+        "es": "Ofrezco consultoría de IA y capacitación práctica en Claude Code a pymes colombianas."
       }
     ]
   },

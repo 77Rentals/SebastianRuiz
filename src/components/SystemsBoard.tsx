@@ -56,7 +56,6 @@ function Panel({ system }: { system: System }) {
       <h3 className="display text-[clamp(1.5rem,1.2rem+1.2vw,2.1rem)] leading-[1.08]">{t(system.name)}</h3>
       <p className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[0.88rem]">
         <span className="rounded-full border border-board-line px-2.5 py-[3px] font-semibold">{t(system.status)}</span>
-        {system.deployedAt && <span className="text-board-soft">{t(system.deployedAt)}</span>}
       </p>
 
       <dl className="mt-5 grid gap-px overflow-hidden rounded-lg border border-board-line bg-board-line">
