@@ -1,6 +1,139 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "issues": [
+    {
+      "date": "2026-12-18",
+      "title": "Claude's memory notes are no longer treated as strict rules",
+      "summary": [
+        "Claude Code moved from 2.1.345 to 2.1.352, mostly fixes.",
+        "Memory notes are now suggestions; strict rules belong in the project instructions file.",
+        "Voice input for Claude Code arrived in beta.",
+        "No new model this week."
+      ],
+      "lessons": [
+        {
+          "level": "do",
+          "title": "Put hard rules in CLAUDE.md, not memory",
+          "bullets": [
+            "Claude can save notes between sessions. This is called auto memory.",
+            "Since version 2.1.348, those notes are no longer presented as rules to follow exactly.",
+            "CLAUDE.md is the project instructions file Claude reads at the start of every session.",
+            "Rules that must never be broken belong there.",
+            "Memory is better for softer notes, like preferences."
+          ],
+          "why": "Your outreach agent relies on approved rules. If any live only in memory notes, they may now be followed less strictly.",
+          "steps": [
+            "Open your project's memory notes and list the rules that must always hold.",
+            "Ask Claude to copy those into the project's CLAUDE.md and show you the change first.",
+            "Run a test task and check the rules still hold."
+          ],
+          "words": [
+            {
+              "term": "Auto memory",
+              "meaning": "Notes Claude saves by itself and reloads in later sessions."
+            },
+            {
+              "term": "CLAUDE.md",
+              "meaning": "A plain text file of standing instructions for one project."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "How to keep Claude's memory tidy",
+          "bullets": [
+            "Keep the always-loaded memory short, as an index pointing to detail files.",
+            "Save what Claude had to figure out, not what it can read from the project.",
+            "Give each topic its own file instead of one long list.",
+            "Prune old notes regularly, because memory grows and gets noisy."
+          ],
+          "why": "Your projects each build up notes over time. A short, pruned memory keeps Claude focused and cheaper to run.",
+          "sources": [
+            {
+              "label": "The components of agent memory",
+              "url": "https://www.anthropic.com/research/components-of-agent-memory"
+            }
+          ]
+        },
+        {
+          "level": "try",
+          "title": "Update Claude Code and check scheduled tasks",
+          "bullets": [
+            "Versions 2.1.346 to 2.1.352 fix several scheduled-task and helper-agent problems.",
+            "A cancelled scheduled cloud run is no longer shown as failed.",
+            "A scheduled task whose model is switched off now moves to the newest allowed Sonnet.",
+            "Windows fixes cover file searches, leftover programs and lost chat history."
+          ],
+          "why": "Your recurring pricing, SEO and outreach jobs depend on these runs finishing once and on time.",
+          "steps": [
+            "Update the Claude desktop app.",
+            "Run one scheduled task by hand.",
+            "Next week, confirm each ran once, on time."
+          ],
+          "words": [
+            {
+              "term": "Scheduled task",
+              "meaning": "A job Claude runs by itself at a set time."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "level": "try",
+          "title": "Dictate prompts with voice in Claude Code",
+          "bullets": [
+            "Voice conversations in Claude Code are in beta on paid plans.",
+            "Available on web and desktop.",
+            "A separate dictation feature types your speech wherever the cursor is."
+          ],
+          "why": "Speaking a long request can be faster than typing it, especially on your phone.",
+          "steps": [
+            "Look for the voice option in Claude Code on desktop or web.",
+            "Dictate one real request and see if the result is as clear as typed."
+          ],
+          "sources": [
+            {
+              "label": "Claude apps changelog",
+              "url": "https://claude.com/changelog"
+            }
+          ]
+        },
+        {
+          "level": "know",
+          "title": "More helper agents can now run at once",
+          "bullets": [
+            "The default limit of helper agents (subagents) running together rose from 20 to 64.",
+            "More parallel work can mean more usage on bigger models.",
+            "You can set your own lower limit."
+          ],
+          "why": "If a task fans out to many helpers, it may use more of your plan than before.",
+          "words": [
+            {
+              "term": "Subagent",
+              "meaning": "A helper agent that Claude hands one part of a job to."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Claude Code changelog",
+              "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        }
+      ],
+      "skipped": "Policy, security and science posts, plus enterprise-only platform and admin updates."
+    },
     {
       "date": "2026-12-11",
       "title": "A quiet week: small Claude Code fixes that help scheduled work",
